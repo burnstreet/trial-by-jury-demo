@@ -1,0 +1,63 @@
+name: Deploy
+
+# Builds the engine at engine.ref with this production, packs web/data/ with the public demo password
+# and force-pushes the result to this repo's gh-pages branch.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false  # npm and pip run later; only the deploy step gets the write token
+      - id: engine
+        run: echo "ref=$(tr -d '[:space:]' < engine.ref)" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v6
+        with:
+          repository: burnstreet/musical-practice
+          ref: ${{ steps.engine.outputs.ref }}
+          path: engine
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: engine/package-lock.json
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Python deps of pack.py
+        run: grep -i '^cryptography==' engine/tools/requirements-dev.txt | pip install -r /dev/stdin
+      - name: Build the app for this production
+        working-directory: engine
+        run: npm ci && npm run build
+        env:
+          MP_PRODUCTION: ${{ github.workspace }}
+      - name: Pack
+        run: |
+          mkdir -p engine/dist/content
+          cp salt engine/dist/content/salt
+          python engine/tools/pack.py --out engine/dist/content --strict
+          cmp salt engine/dist/content/salt  # a new salt would lock every device out
+        env:
+          PITCH_PASSWORD: trial  # public: shown on the start screen
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: engine/dist
+          force_orphan: true
+          commit_message: Deploy ${{ github.sha }} with engine ${{ steps.engine.outputs.ref }}

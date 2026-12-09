@@ -25,6 +25,10 @@ Run in this repo's root, with the engine's venv (`../musical-practice/tools/.ven
 
 Roles: the soloists, and the choir as soprano, alto, tenor and bass (a "Women" or "Men" staff sings in both of its voices). Men's parts are written an octave above their sound.
 
+## Publishing
+
+A push to `main` runs `.github/workflows/deploy.yml`: it builds the engine at `engine.ref` with this production, packs `web/data/` with the public password and `salt`, and force-pushes the site to this repo's `gh-pages` branch (enable Pages on that branch once).
+
 ## Commands
 
 `./mp.ps1 <command>` forwards to `../musical-practice/mp.ps1 -Content <this repo>`, same as the other productions.
