@@ -1,0 +1,3325 @@
+{
+ "scenes": [
+  {
+   "id": "s1",
+   "title": "Hark, the hour of ten is sounding",
+   "items": [
+    {
+     "id": "c01",
+     "type": "song",
+     "songId": "01"
+    },
+    {
+     "id": "l01-1",
+     "type": "line",
+     "role": "chorus",
+     "text": "Hark, the hour of ten is sounding;"
+    },
+    {
+     "id": "l01-2",
+     "type": "line",
+     "role": "chorus",
+     "text": "Hearts with anxious fears are bounding,"
+    },
+    {
+     "id": "l01-3",
+     "type": "line",
+     "role": "chorus",
+     "text": "Hall of Justice crowds surrounding,"
+    },
+    {
+     "id": "l01-4",
+     "type": "line",
+     "role": "chorus",
+     "text": "Breathing hope and fear."
+    },
+    {
+     "id": "l01-5",
+     "type": "line",
+     "role": "chorus",
+     "text": "For today in this arena,"
+    },
+    {
+     "id": "l01-6",
+     "type": "line",
+     "role": "chorus",
+     "text": "Summoned by a stern subpoena,"
+    },
+    {
+     "id": "l01-7",
+     "type": "line",
+     "role": "chorus",
+     "text": "Edwin, sued by Angelina,"
+    },
+    {
+     "id": "l01-8",
+     "type": "line",
+     "role": "chorus",
+     "text": "Shortly will appear."
+    },
+    {
+     "id": "l01-9",
+     "type": "line",
+     "role": "chorus",
+     "text": "For today in this arena,"
+    },
+    {
+     "id": "l01-10",
+     "type": "line",
+     "role": "chorus",
+     "text": "Summoned by a stern subpoena,"
+    },
+    {
+     "id": "l01-11",
+     "type": "line",
+     "role": "chorus",
+     "text": "Edwin, sued by Angelina, will appear,"
+    },
+    {
+     "id": "l01-12",
+     "type": "line",
+     "role": "chorus",
+     "text": "Edwin, sued by Angelina,"
+    },
+    {
+     "id": "l01-13",
+     "type": "line",
+     "role": "chorus",
+     "text": "Shortly will appear."
+    },
+    {
+     "id": "l01-14",
+     "type": "line",
+     "role": "chorus",
+     "text": "Hark, the hour of ten is sounding;"
+    },
+    {
+     "id": "l01-15",
+     "type": "line",
+     "role": "chorus",
+     "text": "Hearts with anxious fears are bounding,"
+    },
+    {
+     "id": "l01-16",
+     "type": "line",
+     "role": "chorus",
+     "text": "Hall of Justice crowds surrounding,"
+    },
+    {
+     "id": "l01-17",
+     "type": "line",
+     "role": "chorus",
+     "text": "Breathing hope and fear."
+    },
+    {
+     "id": "l01-18",
+     "type": "line",
+     "role": "chorus",
+     "text": "For today in this arena,"
+    },
+    {
+     "id": "l01-19",
+     "type": "line",
+     "role": "chorus",
+     "text": "Summoned by a stern subpoena,"
+    },
+    {
+     "id": "l01-20",
+     "type": "line",
+     "role": "chorus",
+     "text": "Edwin, sued by Angelina,"
+    },
+    {
+     "id": "l01-21",
+     "type": "line",
+     "role": "chorus",
+     "text": "Shortly will appear."
+    },
+    {
+     "id": "l01-22",
+     "type": "line",
+     "role": "chorus",
+     "text": "Hark, the hour of ten is sounding;"
+    },
+    {
+     "id": "l01-23",
+     "type": "line",
+     "role": "chorus",
+     "text": "Hearts with anxious fears are bounding,"
+    },
+    {
+     "id": "l01-24",
+     "type": "line",
+     "role": "chorus",
+     "text": "Hall of Justice crowds surrounding,"
+    },
+    {
+     "id": "l01-25",
+     "type": "line",
+     "role": "chorus",
+     "text": "Breathing hope and fear."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Now, jurymen, hear my advice",
+   "items": [
+    {
+     "id": "c01a",
+     "type": "song",
+     "songId": "01a"
+    },
+    {
+     "id": "l01a-1",
+     "type": "line",
+     "role": "usher",
+     "text": "Now, jurymen, hear my advice,"
+    },
+    {
+     "id": "l01a-2",
+     "type": "line",
+     "role": "usher",
+     "text": "All kinds of vulgar prejudice"
+    },
+    {
+     "id": "l01a-3",
+     "type": "line",
+     "role": "usher",
+     "text": "I pray you set aside,"
+    },
+    {
+     "id": "l01a-4",
+     "type": "line",
+     "role": "usher",
+     "text": "I pray you set aside:"
+    },
+    {
+     "id": "l01a-5",
+     "type": "line",
+     "role": "usher",
+     "text": "With stern judicial frame of mind,"
+    },
+    {
+     "id": "l01a-6",
+     "type": "line",
+     "role": "usher",
+     "text": "From bias free of ev'ry kind,"
+    },
+    {
+     "id": "l01a-7",
+     "type": "line",
+     "role": "usher",
+     "text": "This trial must be tried!"
+    },
+    {
+     "id": "l01a-8",
+     "type": "line",
+     "role": "chorus",
+     "text": "From bias free of ev'ry kind,"
+    },
+    {
+     "id": "l01a-9",
+     "type": "line",
+     "role": "chorus",
+     "text": "This trial must be tried!"
+    },
+    {
+     "id": "l01a-10",
+     "type": "line",
+     "role": "usher",
+     "text": "Oh, listen to the plaintiff's case:"
+    },
+    {
+     "id": "l01a-11",
+     "type": "line",
+     "role": "usher",
+     "text": "Observe the features of her face,"
+    },
+    {
+     "id": "l01a-12",
+     "type": "line",
+     "role": "usher",
+     "text": "The broken hearted bride."
+    },
+    {
+     "id": "l01a-13",
+     "type": "line",
+     "role": "usher",
+     "text": "Condole with her distress of mind:"
+    },
+    {
+     "id": "l01a-14",
+     "type": "line",
+     "role": "usher",
+     "text": "From bias free of ev'ry kind,"
+    },
+    {
+     "id": "l01a-15",
+     "type": "line",
+     "role": "usher",
+     "text": "This trial must be tried!"
+    },
+    {
+     "id": "l01a-16",
+     "type": "line",
+     "role": "chorus",
+     "text": "From bias free of ev'ry kind,"
+    },
+    {
+     "id": "l01a-17",
+     "type": "line",
+     "role": "chorus",
+     "text": "This trial must be tried!"
+    },
+    {
+     "id": "l01a-18",
+     "type": "line",
+     "role": "usher",
+     "text": "And when, amid the plaintiff's shrieks,"
+    },
+    {
+     "id": "l01a-19",
+     "type": "line",
+     "role": "usher",
+     "text": "The ruffianly defendant speaks,"
+    },
+    {
+     "id": "l01a-20",
+     "type": "line",
+     "role": "usher",
+     "text": "Upon the other side;"
+    },
+    {
+     "id": "l01a-21",
+     "type": "line",
+     "role": "usher",
+     "text": "What he may say you needn't mind."
+    },
+    {
+     "id": "l01a-22",
+     "type": "line",
+     "role": "usher",
+     "text": "From bias free of ev'ry kind,"
+    },
+    {
+     "id": "l01a-23",
+     "type": "line",
+     "role": "usher",
+     "text": "This trial must be tried!"
+    },
+    {
+     "id": "l01a-24",
+     "type": "line",
+     "role": "chorus",
+     "text": "From bias free of ev'ry kind,"
+    },
+    {
+     "id": "l01a-25",
+     "type": "line",
+     "role": "chorus",
+     "text": "This trial must be tried!"
+    },
+    {
+     "id": "l01a-26",
+     "type": "line",
+     "role": "defendant",
+     "text": "Is this the Court of the Exchequer?"
+    },
+    {
+     "id": "l01a-27",
+     "type": "line",
+     "role": "chorus",
+     "text": "It is!"
+    },
+    {
+     "id": "l01a-28",
+     "type": "line",
+     "role": "defendant",
+     "text": "Be firm, be firm, my pecker!"
+    },
+    {
+     "id": "l01a-29",
+     "type": "line",
+     "role": "defendant",
+     "text": "Your evil star's in the ascendant!"
+    },
+    {
+     "id": "l01a-30",
+     "type": "line",
+     "role": "chorus",
+     "text": "Who are you?"
+    },
+    {
+     "id": "l01a-31",
+     "type": "line",
+     "role": "defendant",
+     "text": "I'm the Defendant!"
+    },
+    {
+     "id": "l01a-32",
+     "type": "line",
+     "role": "chorus",
+     "text": "Monster, dread our damages."
+    },
+    {
+     "id": "l01a-33",
+     "type": "line",
+     "role": "chorus",
+     "text": "We're the Jury,"
+    },
+    {
+     "id": "l01a-34",
+     "type": "line",
+     "role": "chorus",
+     "text": "Dread our fury!"
+    },
+    {
+     "id": "l01a-35",
+     "type": "line",
+     "role": "defendant",
+     "text": "Hear me, hear me, if you please,"
+    },
+    {
+     "id": "l01a-36",
+     "type": "line",
+     "role": "defendant",
+     "text": "These are very strange proceedings:"
+    },
+    {
+     "id": "l01a-37",
+     "type": "line",
+     "role": "defendant",
+     "text": "For, permit me to remark,"
+    },
+    {
+     "id": "l01a-38",
+     "type": "line",
+     "role": "defendant",
+     "text": "On the merits of my pleadings,"
+    },
+    {
+     "id": "l01a-39",
+     "type": "line",
+     "role": "defendant",
+     "text": "You're at present in the dark."
+    },
+    {
+     "id": "l01a-40",
+     "type": "line",
+     "role": "chorus",
+     "text": "That's a very true remark,"
+    },
+    {
+     "id": "l01a-41",
+     "type": "line",
+     "role": "chorus",
+     "text": "On the merits of his pleadings,"
+    },
+    {
+     "id": "l01a-42",
+     "type": "line",
+     "role": "chorus",
+     "text": "We're entirely in the dark!"
+    },
+    {
+     "id": "l01a-43",
+     "type": "line",
+     "role": "chorus",
+     "text": "Ha! Ha! Ho! Ho!"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "When first my old, old love I knew",
+   "items": [
+    {
+     "id": "c02",
+     "type": "song",
+     "songId": "02"
+    },
+    {
+     "id": "l02-1",
+     "type": "line",
+     "role": "defendant",
+     "text": "When first my old, old love I knew,"
+    },
+    {
+     "id": "l02-2",
+     "type": "line",
+     "role": "defendant",
+     "text": "My bosom welled with joy;"
+    },
+    {
+     "id": "l02-3",
+     "type": "line",
+     "role": "defendant",
+     "text": "My riches at her feet I threw,"
+    },
+    {
+     "id": "l02-4",
+     "type": "line",
+     "role": "defendant",
+     "text": "I was a lovesick boy!"
+    },
+    {
+     "id": "l02-5",
+     "type": "line",
+     "role": "defendant",
+     "text": "No terms seemed too extravagant"
+    },
+    {
+     "id": "l02-6",
+     "type": "line",
+     "role": "defendant",
+     "text": "Upon her to employ;"
+    },
+    {
+     "id": "l02-7",
+     "type": "line",
+     "role": "defendant",
+     "text": "I used to mope, and sigh, and pant,"
+    },
+    {
+     "id": "l02-8",
+     "type": "line",
+     "role": "defendant",
+     "text": "Just like a lovesick boy!"
+    },
+    {
+     "id": "l02-9",
+     "type": "line",
+     "role": "defendant",
+     "text": "Tinkatank! Tinkatank! Tinkatank!"
+    },
+    {
+     "id": "l02-10",
+     "type": "line",
+     "role": "chorus",
+     "text": "Tinkatank!"
+    },
+    {
+     "id": "l02-11",
+     "type": "line",
+     "role": "defendant",
+     "text": "Tinkatank! Tinkatank! Tinkatank!"
+    },
+    {
+     "id": "l02-12",
+     "type": "line",
+     "role": "chorus",
+     "text": "Tinkatank!"
+    },
+    {
+     "id": "l02-13",
+     "type": "line",
+     "role": "defendant",
+     "text": "I used to mope, and sigh, and pant,"
+    },
+    {
+     "id": "l02-14",
+     "type": "line",
+     "role": "defendant",
+     "text": "Just like a lovesick boy!"
+    },
+    {
+     "id": "l02-15",
+     "type": "line",
+     "role": "defendant",
+     "text": "But joy incessant palls the sense;"
+    },
+    {
+     "id": "l02-16",
+     "type": "line",
+     "role": "defendant",
+     "text": "And love, unchanged, will cloy,"
+    },
+    {
+     "id": "l02-17",
+     "type": "line",
+     "role": "defendant",
+     "text": "And she became a bore intense"
+    },
+    {
+     "id": "l02-18",
+     "type": "line",
+     "role": "defendant",
+     "text": "Unto her lovesick boy!"
+    },
+    {
+     "id": "l02-19",
+     "type": "line",
+     "role": "defendant",
+     "text": "With fitful glimmer burnt my flame,"
+    },
+    {
+     "id": "l02-20",
+     "type": "line",
+     "role": "defendant",
+     "text": "And I grew cold and coy,"
+    },
+    {
+     "id": "l02-21",
+     "type": "line",
+     "role": "defendant",
+     "text": "At last, one morning, I became"
+    },
+    {
+     "id": "l02-22",
+     "type": "line",
+     "role": "defendant",
+     "text": "Another's lovesick boy."
+    },
+    {
+     "id": "l02-23",
+     "type": "line",
+     "role": "defendant",
+     "text": "Tinkatank! Tinkatank! Tinkatank!"
+    },
+    {
+     "id": "l02-24",
+     "type": "line",
+     "role": "chorus",
+     "text": "Tinkatank!"
+    },
+    {
+     "id": "l02-25",
+     "type": "line",
+     "role": "defendant",
+     "text": "Tinkatank! Tinkatank! Tinkatank!"
+    },
+    {
+     "id": "l02-26",
+     "type": "line",
+     "role": "chorus",
+     "text": "Tinkatank!"
+    },
+    {
+     "id": "l02-27",
+     "type": "line",
+     "role": "defendant",
+     "text": "I used to mope, and sigh, and pant,"
+    },
+    {
+     "id": "l02-28",
+     "type": "line",
+     "role": "defendant",
+     "text": "Just like a lovesick boy!"
+    },
+    {
+     "id": "l02-29",
+     "type": "line",
+     "role": "chorus",
+     "text": "Tinkatank!"
+    },
+    {
+     "id": "l02-30",
+     "type": "line",
+     "role": "chorus",
+     "text": "Oh, I was like that when a lad!"
+    },
+    {
+     "id": "l02-31",
+     "type": "line",
+     "role": "chorus",
+     "text": "A shocking young scamp of a rover,"
+    },
+    {
+     "id": "l02-32",
+     "type": "line",
+     "role": "chorus",
+     "text": "I behaved like a regular cad;"
+    },
+    {
+     "id": "l02-33",
+     "type": "line",
+     "role": "chorus",
+     "text": "But that sort of thing is all over."
+    },
+    {
+     "id": "l02-34",
+     "type": "line",
+     "role": "chorus",
+     "text": "I'm now a respectable chap"
+    },
+    {
+     "id": "l02-35",
+     "type": "line",
+     "role": "chorus",
+     "text": "And shine with a virtue resplendent"
+    },
+    {
+     "id": "l02-36",
+     "type": "line",
+     "role": "chorus",
+     "text": "And, therefore, I haven't a scrap"
+    },
+    {
+     "id": "l02-37",
+     "type": "line",
+     "role": "chorus",
+     "text": "Of sympathy with the defendant!"
+    },
+    {
+     "id": "l02-38",
+     "type": "line",
+     "role": "chorus",
+     "text": "He shall treat us with awe,"
+    },
+    {
+     "id": "l02-39",
+     "type": "line",
+     "role": "chorus",
+     "text": "If there isn't a flaw,"
+    },
+    {
+     "id": "l02-40",
+     "type": "line",
+     "role": "chorus",
+     "text": "Singing so merrily, Triallalaw!"
+    },
+    {
+     "id": "l02-41",
+     "type": "line",
+     "role": "chorus",
+     "text": "Triallalaw! Triallalaw!"
+    },
+    {
+     "id": "l02-42",
+     "type": "line",
+     "role": "chorus",
+     "text": "Singing so merrily, Triallalaw!"
+    },
+    {
+     "id": "l02-43",
+     "type": "line",
+     "role": "chorus",
+     "text": "Triallalaw! Triallalaw!"
+    },
+    {
+     "id": "l02-44",
+     "type": "line",
+     "role": "chorus",
+     "text": "Singing so merrily, Triallalaw!"
+    },
+    {
+     "id": "l02-45",
+     "type": "line",
+     "role": "chorus",
+     "text": "Triallalaw! Triallalaw!"
+    },
+    {
+     "id": "l02-46",
+     "type": "line",
+     "role": "chorus",
+     "text": "Singing so merrily, Triallalaw!"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Silence in Court! Silence in Court!",
+   "items": [
+    {
+     "id": "c03",
+     "type": "song",
+     "songId": "03"
+    },
+    {
+     "id": "l03-1",
+     "type": "line",
+     "role": "usher",
+     "text": "Silence in Court! Silence in Court!"
+    },
+    {
+     "id": "l03-2",
+     "type": "line",
+     "role": "usher",
+     "text": "And all attention lend."
+    },
+    {
+     "id": "l03-3",
+     "type": "line",
+     "role": "usher",
+     "text": "Behold your Judge!"
+    },
+    {
+     "id": "l03-4",
+     "type": "line",
+     "role": "usher",
+     "text": "In due submission bend!"
+    },
+    {
+     "id": "l03-5",
+     "type": "line",
+     "role": "chorus",
+     "text": "All hail, great Judge!"
+    },
+    {
+     "id": "l03-6",
+     "type": "line",
+     "role": "chorus",
+     "text": "To your bright rays"
+    },
+    {
+     "id": "l03-7",
+     "type": "line",
+     "role": "chorus",
+     "text": "We never grudge"
+    },
+    {
+     "id": "l03-8",
+     "type": "line",
+     "role": "chorus",
+     "text": "Ecstatic praise."
+    },
+    {
+     "id": "l03-9",
+     "type": "line",
+     "role": "chorus",
+     "text": "All hail!"
+    },
+    {
+     "id": "l03-10",
+     "type": "line",
+     "role": "chorus",
+     "text": "All hail! All hail!"
+    },
+    {
+     "id": "l03-11",
+     "type": "line",
+     "role": "chorus",
+     "text": "May each decree"
+    },
+    {
+     "id": "l03-12",
+     "type": "line",
+     "role": "chorus",
+     "text": "As statute rank,"
+    },
+    {
+     "id": "l03-13",
+     "type": "line",
+     "role": "chorus",
+     "text": "And never be"
+    },
+    {
+     "id": "l03-14",
+     "type": "line",
+     "role": "chorus",
+     "text": "Reversed in Banc."
+    },
+    {
+     "id": "l03-15",
+     "type": "line",
+     "role": "chorus",
+     "text": "All hail!"
+    },
+    {
+     "id": "l03-16",
+     "type": "line",
+     "role": "chorus",
+     "text": "All hail! All hail!"
+    },
+    {
+     "id": "l03-17",
+     "type": "line",
+     "role": "judge",
+     "text": "For these kind words accept my thanks, I pray,"
+    },
+    {
+     "id": "l03-18",
+     "type": "line",
+     "role": "judge",
+     "text": "A Breach of Promise we've to try today."
+    },
+    {
+     "id": "l03-19",
+     "type": "line",
+     "role": "judge",
+     "text": "But firstly if the time you'll not begrudge,"
+    },
+    {
+     "id": "l03-20",
+     "type": "line",
+     "role": "judge",
+     "text": "I'll tell you how I came to be a Judge."
+    },
+    {
+     "id": "l03-21",
+     "type": "line",
+     "role": "chorus",
+     "text": "He'll tell us how,"
+    },
+    {
+     "id": "l03-22",
+     "type": "line",
+     "role": "chorus",
+     "text": "He'll tell us how he came to be a Judge!"
+    },
+    {
+     "id": "l03-23",
+     "type": "line",
+     "role": "judge",
+     "text": "I'll tell you how,"
+    },
+    {
+     "id": "l03-24",
+     "type": "line",
+     "role": "chorus",
+     "text": "He'll tell us how,"
+    },
+    {
+     "id": "l03-25",
+     "type": "line",
+     "role": "judge",
+     "text": "I'll tell you how,"
+    },
+    {
+     "id": "l03-26",
+     "type": "line",
+     "role": "chorus",
+     "text": "He'll tell us how he came to be a Judge!"
+    },
+    {
+     "id": "l03-27",
+     "type": "line",
+     "role": "judge",
+     "text": "Let me speak,"
+    },
+    {
+     "id": "l03-28",
+     "type": "line",
+     "role": "chorus",
+     "text": "Let him speak,"
+    },
+    {
+     "id": "l03-29",
+     "type": "line",
+     "role": "judge",
+     "text": "Let me speak,"
+    },
+    {
+     "id": "l03-30",
+     "type": "line",
+     "role": "chorus",
+     "text": "Let him speak,"
+    },
+    {
+     "id": "l03-31",
+     "type": "line",
+     "role": "judge",
+     "text": "Let me speak,"
+    },
+    {
+     "id": "l03-32",
+     "type": "line",
+     "role": "chorus",
+     "text": "Yes, let him speak,"
+    },
+    {
+     "id": "l03-33",
+     "type": "line",
+     "role": "judge",
+     "text": "Let me speak,"
+    },
+    {
+     "id": "l03-34",
+     "type": "line",
+     "role": "judge",
+     "text": "Let me speak."
+    },
+    {
+     "id": "l03-35",
+     "type": "line",
+     "role": "chorus",
+     "text": "Hush! Hush!"
+    },
+    {
+     "id": "l03-36",
+     "type": "line",
+     "role": "chorus",
+     "text": "He'll tell us how, tell us how!"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "When I, good friends, was called to the Bar",
+   "items": [
+    {
+     "id": "c04",
+     "type": "song",
+     "songId": "04"
+    },
+    {
+     "id": "l04-1",
+     "type": "line",
+     "role": "judge",
+     "text": "When I, good friends, was called to the Bar,"
+    },
+    {
+     "id": "l04-2",
+     "type": "line",
+     "role": "judge",
+     "text": "I'd an appetite fresh and hearty,"
+    },
+    {
+     "id": "l04-3",
+     "type": "line",
+     "role": "judge",
+     "text": "But I was, as many young barristers are,"
+    },
+    {
+     "id": "l04-4",
+     "type": "line",
+     "role": "judge",
+     "text": "An impecunious party."
+    },
+    {
+     "id": "l04-5",
+     "type": "line",
+     "role": "judge",
+     "text": "I'd a swallowtail coat of a beautiful blue,"
+    },
+    {
+     "id": "l04-6",
+     "type": "line",
+     "role": "judge",
+     "text": "A brief which I brought of a booby,"
+    },
+    {
+     "id": "l04-7",
+     "type": "line",
+     "role": "judge",
+     "text": "A couple of shirts and a collar or two,"
+    },
+    {
+     "id": "l04-8",
+     "type": "line",
+     "role": "judge",
+     "text": "And a ring that looked like a ruby!"
+    },
+    {
+     "id": "l04-9",
+     "type": "line",
+     "role": "chorus",
+     "text": "A couple of shirts and a collar or two,"
+    },
+    {
+     "id": "l04-10",
+     "type": "line",
+     "role": "chorus",
+     "text": "And a ring that looked like a ruby!"
+    },
+    {
+     "id": "l04-11",
+     "type": "line",
+     "role": "judge",
+     "text": "In Westminster Hall I danced a dance,"
+    },
+    {
+     "id": "l04-12",
+     "type": "line",
+     "role": "judge",
+     "text": "Like a semidespondent fury;"
+    },
+    {
+     "id": "l04-13",
+     "type": "line",
+     "role": "judge",
+     "text": "For I thought I never should hit on a chance"
+    },
+    {
+     "id": "l04-14",
+     "type": "line",
+     "role": "judge",
+     "text": "Of addressing a British Jury."
+    },
+    {
+     "id": "l04-15",
+     "type": "line",
+     "role": "judge",
+     "text": "But I soon got tired of thirdclass journeys,"
+    },
+    {
+     "id": "l04-16",
+     "type": "line",
+     "role": "judge",
+     "text": "And dinners of bread and water;"
+    },
+    {
+     "id": "l04-17",
+     "type": "line",
+     "role": "judge",
+     "text": "So I fell in love with a rich attorney's"
+    },
+    {
+     "id": "l04-18",
+     "type": "line",
+     "role": "judge",
+     "text": "Elderly, ugly daughter."
+    },
+    {
+     "id": "l04-19",
+     "type": "line",
+     "role": "chorus",
+     "text": "So he fell in love with a rich attorney's"
+    },
+    {
+     "id": "l04-20",
+     "type": "line",
+     "role": "chorus",
+     "text": "Elderly, ugly daughter."
+    },
+    {
+     "id": "l04-21",
+     "type": "line",
+     "role": "judge",
+     "text": "The rich attorney, he jumped with joy,"
+    },
+    {
+     "id": "l04-22",
+     "type": "line",
+     "role": "judge",
+     "text": "And replied to my fond professions:"
+    },
+    {
+     "id": "l04-23",
+     "type": "line",
+     "role": "judge",
+     "text": "\"You shall reap the reward of your pluck, my boy,"
+    },
+    {
+     "id": "l04-24",
+     "type": "line",
+     "role": "judge",
+     "text": "At the Bailey and Middlesex Sessions."
+    },
+    {
+     "id": "l04-25",
+     "type": "line",
+     "role": "judge",
+     "text": "You'll soon get used to her looks,\" said he,"
+    },
+    {
+     "id": "l04-26",
+     "type": "line",
+     "role": "judge",
+     "text": "\"And a very nice girl you'll find her:"
+    },
+    {
+     "id": "l04-27",
+     "type": "line",
+     "role": "judge",
+     "text": "She may very well pass for fortythree"
+    },
+    {
+     "id": "l04-28",
+     "type": "line",
+     "role": "judge",
+     "text": "In the dusk, with a light behind her!\""
+    },
+    {
+     "id": "l04-29",
+     "type": "line",
+     "role": "chorus",
+     "text": "She may very well pass for fortythree"
+    },
+    {
+     "id": "l04-30",
+     "type": "line",
+     "role": "chorus",
+     "text": "In the dusk, with a light behind her!"
+    },
+    {
+     "id": "l04-31",
+     "type": "line",
+     "role": "judge",
+     "text": "The rich attorney was as good as his word:"
+    },
+    {
+     "id": "l04-32",
+     "type": "line",
+     "role": "judge",
+     "text": "The briefs came trooping gaily,"
+    },
+    {
+     "id": "l04-33",
+     "type": "line",
+     "role": "judge",
+     "text": "And every day my voice was heard"
+    },
+    {
+     "id": "l04-34",
+     "type": "line",
+     "role": "judge",
+     "text": "At the Sessions or Ancient Bailey."
+    },
+    {
+     "id": "l04-35",
+     "type": "line",
+     "role": "judge",
+     "text": "All thieves who could my fees afford"
+    },
+    {
+     "id": "l04-36",
+     "type": "line",
+     "role": "judge",
+     "text": "Relied on my orations,"
+    },
+    {
+     "id": "l04-37",
+     "type": "line",
+     "role": "judge",
+     "text": "And many a burglar I've restored"
+    },
+    {
+     "id": "l04-38",
+     "type": "line",
+     "role": "judge",
+     "text": "To his friends and his relations."
+    },
+    {
+     "id": "l04-39",
+     "type": "line",
+     "role": "chorus",
+     "text": "And many a burglar he's restored"
+    },
+    {
+     "id": "l04-40",
+     "type": "line",
+     "role": "chorus",
+     "text": "To his friends and his relations."
+    },
+    {
+     "id": "l04-41",
+     "type": "line",
+     "role": "judge",
+     "text": "At length I became as rich as the Gurneys:"
+    },
+    {
+     "id": "l04-42",
+     "type": "line",
+     "role": "judge",
+     "text": "An incubus then I thought her,"
+    },
+    {
+     "id": "l04-43",
+     "type": "line",
+     "role": "judge",
+     "text": "So I threw over that rich attorney's"
+    },
+    {
+     "id": "l04-44",
+     "type": "line",
+     "role": "judge",
+     "text": "Elderly, ugly daughter."
+    },
+    {
+     "id": "l04-45",
+     "type": "line",
+     "role": "judge",
+     "text": "The rich attorney my character high"
+    },
+    {
+     "id": "l04-46",
+     "type": "line",
+     "role": "judge",
+     "text": "Tried vainly to disparage;"
+    },
+    {
+     "id": "l04-47",
+     "type": "line",
+     "role": "judge",
+     "text": "And now, if you please, I'm ready to try"
+    },
+    {
+     "id": "l04-48",
+     "type": "line",
+     "role": "judge",
+     "text": "This Breach of Promise of Marriage!"
+    },
+    {
+     "id": "l04-49",
+     "type": "line",
+     "role": "chorus",
+     "text": "And now, if you please, he's ready to try"
+    },
+    {
+     "id": "l04-50",
+     "type": "line",
+     "role": "chorus",
+     "text": "This Breach of Promise of Marriage!"
+    },
+    {
+     "id": "l04-51",
+     "type": "line",
+     "role": "judge",
+     "text": "For now I'm a Judge!"
+    },
+    {
+     "id": "l04-52",
+     "type": "line",
+     "role": "chorus",
+     "text": "And a good Judge too!"
+    },
+    {
+     "id": "l04-53",
+     "type": "line",
+     "role": "judge",
+     "text": "Yes, now I'm a Judge!"
+    },
+    {
+     "id": "l04-54",
+     "type": "line",
+     "role": "chorus",
+     "text": "And a good Judge too!"
+    },
+    {
+     "id": "l04-55",
+     "type": "line",
+     "role": "judge",
+     "text": "Though all my law be fudge,"
+    },
+    {
+     "id": "l04-56",
+     "type": "line",
+     "role": "judge",
+     "text": "Yet I'll never, never budge,"
+    },
+    {
+     "id": "l04-57",
+     "type": "line",
+     "role": "judge",
+     "text": "But I'll live and die a Judge!"
+    },
+    {
+     "id": "l04-58",
+     "type": "line",
+     "role": "chorus",
+     "text": "And a good Judge too!"
+    },
+    {
+     "id": "l04-59",
+     "type": "line",
+     "role": "judge",
+     "text": "It was managed by a job:"
+    },
+    {
+     "id": "l04-60",
+     "type": "line",
+     "role": "chorus",
+     "text": "And a good job too!"
+    },
+    {
+     "id": "l04-61",
+     "type": "line",
+     "role": "judge",
+     "text": "It was managed by a job:"
+    },
+    {
+     "id": "l04-62",
+     "type": "line",
+     "role": "chorus",
+     "text": "And a good job too!"
+    },
+    {
+     "id": "l04-63",
+     "type": "line",
+     "role": "judge",
+     "text": "It is patent to the mob,"
+    },
+    {
+     "id": "l04-64",
+     "type": "line",
+     "role": "judge",
+     "text": "That my being made a nob"
+    },
+    {
+     "id": "l04-65",
+     "type": "line",
+     "role": "judge",
+     "text": "Was effected by a job."
+    },
+    {
+     "id": "l04-66",
+     "type": "line",
+     "role": "chorus",
+     "text": "And a good job too!"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "Swear thou the Jury!",
+   "items": [
+    {
+     "id": "c05",
+     "type": "song",
+     "songId": "05"
+    },
+    {
+     "id": "l05-1",
+     "type": "line",
+     "role": "counsel",
+     "text": "Swear thou the Jury!"
+    },
+    {
+     "id": "l05-2",
+     "type": "line",
+     "role": "usher",
+     "text": "Kneel, Jurymen, oh, kneel!"
+    },
+    {
+     "id": "l05-3",
+     "type": "line",
+     "role": "usher",
+     "text": "Oh, will you swear by yonder skies,"
+    },
+    {
+     "id": "l05-4",
+     "type": "line",
+     "role": "usher",
+     "text": "Whatever question may arise,"
+    },
+    {
+     "id": "l05-5",
+     "type": "line",
+     "role": "usher",
+     "text": "'Twixt rich and poor, 'twixt low and high,"
+    },
+    {
+     "id": "l05-6",
+     "type": "line",
+     "role": "usher",
+     "text": "That you will well and truly try?"
+    },
+    {
+     "id": "l05-7",
+     "type": "line",
+     "role": "chorus",
+     "text": "To all of this we make reply,"
+    },
+    {
+     "id": "l05-8",
+     "type": "line",
+     "role": "chorus",
+     "text": "By the dull slate of yonder sky:"
+    },
+    {
+     "id": "l05-9",
+     "type": "line",
+     "role": "chorus",
+     "text": "That we will well and truly try."
+    },
+    {
+     "id": "l05-10",
+     "type": "line",
+     "role": "chorus",
+     "text": "They will well and truly try!"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "Where is the Plaintiff?",
+   "items": [
+    {
+     "id": "c06",
+     "type": "song",
+     "songId": "06"
+    },
+    {
+     "id": "l06-1",
+     "type": "line",
+     "role": "counsel",
+     "text": "Where is the Plaintiff?"
+    },
+    {
+     "id": "l06-2",
+     "type": "line",
+     "role": "counsel",
+     "text": "Let her now be brought."
+    },
+    {
+     "id": "l06-3",
+     "type": "line",
+     "role": "usher",
+     "text": "Oh, Angelina!"
+    },
+    {
+     "id": "l06-4",
+     "type": "line",
+     "role": "usher",
+     "text": "Come thou into Court!"
+    },
+    {
+     "id": "l06-5",
+     "type": "line",
+     "role": "usher",
+     "text": "Angelina!"
+    },
+    {
+     "id": "l06-6",
+     "type": "line",
+     "role": "defendant",
+     "text": "Angelina!"
+    },
+    {
+     "id": "l06-7",
+     "type": "line",
+     "role": "usher",
+     "text": "Angelina!"
+    },
+    {
+     "id": "l06-8",
+     "type": "line",
+     "role": "defendant",
+     "text": "Angeli-"
+    },
+    {
+     "id": "l06-9",
+     "type": "line",
+     "role": "usher",
+     "text": "na!"
+    },
+    {
+     "id": "l06-10",
+     "type": "line",
+     "role": "chorus",
+     "text": "Comes the broken flower,"
+    },
+    {
+     "id": "l06-11",
+     "type": "line",
+     "role": "chorus",
+     "text": "Comes the cheated maid,"
+    },
+    {
+     "id": "l06-12",
+     "type": "line",
+     "role": "chorus",
+     "text": "Though the tempest lower,"
+    },
+    {
+     "id": "l06-13",
+     "type": "line",
+     "role": "chorus",
+     "text": "Rain and cloud will fade!"
+    },
+    {
+     "id": "l06-14",
+     "type": "line",
+     "role": "chorus",
+     "text": "Take, oh maid, these posies:"
+    },
+    {
+     "id": "l06-15",
+     "type": "line",
+     "role": "chorus",
+     "text": "Though thy beauty rare"
+    },
+    {
+     "id": "l06-16",
+     "type": "line",
+     "role": "chorus",
+     "text": "Shame the blushing roses:"
+    },
+    {
+     "id": "l06-17",
+     "type": "line",
+     "role": "chorus",
+     "text": "They are passing fair,"
+    },
+    {
+     "id": "l06-18",
+     "type": "line",
+     "role": "chorus",
+     "text": "They are passing fair!"
+    },
+    {
+     "id": "l06-19",
+     "type": "line",
+     "role": "chorus",
+     "text": "Wear the flowers till they fade;"
+    },
+    {
+     "id": "l06-20",
+     "type": "line",
+     "role": "chorus",
+     "text": "Happy, happy be thy life, O maid!"
+    },
+    {
+     "id": "l06-21",
+     "type": "line",
+     "role": "chorus",
+     "text": "Wear the flowers till they fade;"
+    },
+    {
+     "id": "l06-22",
+     "type": "line",
+     "role": "chorus",
+     "text": "Happy be thy life, O maid!"
+    },
+    {
+     "id": "l06-23",
+     "type": "line",
+     "role": "chorus",
+     "text": "Happy, happy be thy life, O maid!"
+    },
+    {
+     "id": "l06-24",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "O'er the season vernal,"
+    },
+    {
+     "id": "l06-25",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Time may cast a shade;"
+    },
+    {
+     "id": "l06-26",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Sunshine if eternal,"
+    },
+    {
+     "id": "l06-27",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Makes the roses fade:"
+    },
+    {
+     "id": "l06-28",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Time may do his duty;"
+    },
+    {
+     "id": "l06-29",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Let the thief alone:"
+    },
+    {
+     "id": "l06-30",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Winter hath a beauty"
+    },
+    {
+     "id": "l06-31",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "That is all his own,"
+    },
+    {
+     "id": "l06-32",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "That is all his own."
+    },
+    {
+     "id": "l06-33",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Fairest days are sun and shade:"
+    },
+    {
+     "id": "l06-34",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "I am no unhappy maid!"
+    },
+    {
+     "id": "l06-35",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Fairest days are sun and shade:"
+    },
+    {
+     "id": "l06-36",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "I am no unhappy maid!"
+    },
+    {
+     "id": "l06-37",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "I am no unhappy maid,"
+    },
+    {
+     "id": "l06-38",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Unhappy maid!"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "Oh, never, never, never",
+   "items": [
+    {
+     "id": "c07",
+     "type": "song",
+     "songId": "07"
+    },
+    {
+     "id": "l07-1",
+     "type": "line",
+     "role": "judge",
+     "text": "Oh, never, never, never,"
+    },
+    {
+     "id": "l07-2",
+     "type": "line",
+     "role": "judge",
+     "text": "Since I joined the human race,"
+    },
+    {
+     "id": "l07-3",
+     "type": "line",
+     "role": "judge",
+     "text": "Saw I so exquisitely fair a face."
+    },
+    {
+     "id": "l07-4",
+     "type": "line",
+     "role": "chorus",
+     "text": "Ah, sly dog!"
+    },
+    {
+     "id": "l07-5",
+     "type": "line",
+     "role": "judge",
+     "text": "How say you, is she not designed for capture?"
+    },
+    {
+     "id": "l07-6",
+     "type": "line",
+     "role": "foreman",
+     "text": "We've but one word, my lord,"
+    },
+    {
+     "id": "l07-7",
+     "type": "line",
+     "role": "foreman",
+     "text": "And that is \"Rapture!\""
+    },
+    {
+     "id": "l07-8",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Your kindness, gentlemen,"
+    },
+    {
+     "id": "l07-9",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Quite overpowers!"
+    },
+    {
+     "id": "l07-10",
+     "type": "line",
+     "role": "chorus",
+     "text": "We love you fondly,"
+    },
+    {
+     "id": "l07-11",
+     "type": "line",
+     "role": "chorus",
+     "text": "And would make you ours!"
+    },
+    {
+     "id": "l07-12",
+     "type": "line",
+     "role": "chorus",
+     "text": "Ah! sly dogs,"
+    },
+    {
+     "id": "l07-13",
+     "type": "line",
+     "role": "chorus",
+     "text": "Ah! sly dogs!"
+    },
+    {
+     "id": "l07-14",
+     "type": "line",
+     "role": "chorus",
+     "text": "We love you fondly,"
+    },
+    {
+     "id": "l07-15",
+     "type": "line",
+     "role": "chorus",
+     "text": "And would make you,"
+    },
+    {
+     "id": "l07-16",
+     "type": "line",
+     "role": "chorus",
+     "text": "Would make you ours!"
+    },
+    {
+     "id": "l07-17",
+     "type": "line",
+     "role": "chorus",
+     "text": "Monster, monster!"
+    },
+    {
+     "id": "l07-18",
+     "type": "line",
+     "role": "chorus",
+     "text": "Dread our fury!"
+    },
+    {
+     "id": "l07-19",
+     "type": "line",
+     "role": "chorus",
+     "text": "There's the Judge and we're the Jury,"
+    },
+    {
+     "id": "l07-20",
+     "type": "line",
+     "role": "chorus",
+     "text": "Come, substantial damages!"
+    },
+    {
+     "id": "l07-21",
+     "type": "line",
+     "role": "chorus",
+     "text": "Substantial damages!"
+    },
+    {
+     "id": "l07-22",
+     "type": "line",
+     "role": "chorus",
+     "text": "Damages!"
+    },
+    {
+     "id": "l07-23",
+     "type": "line",
+     "role": "usher",
+     "text": "Silence in Court!"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "May it please you, my lud!",
+   "items": [
+    {
+     "id": "c08",
+     "type": "song",
+     "songId": "08"
+    },
+    {
+     "id": "l08-1",
+     "type": "line",
+     "role": "counsel",
+     "text": "May it please you, my lud!"
+    },
+    {
+     "id": "l08-2",
+     "type": "line",
+     "role": "counsel",
+     "text": "Gentlemen of the jury!"
+    },
+    {
+     "id": "l08-3",
+     "type": "line",
+     "role": "counsel",
+     "text": "With a sense of deep emotion,"
+    },
+    {
+     "id": "l08-4",
+     "type": "line",
+     "role": "counsel",
+     "text": "I approach this painful case;"
+    },
+    {
+     "id": "l08-5",
+     "type": "line",
+     "role": "counsel",
+     "text": "For I never had a notion"
+    },
+    {
+     "id": "l08-6",
+     "type": "line",
+     "role": "counsel",
+     "text": "That a man could be so base,"
+    },
+    {
+     "id": "l08-7",
+     "type": "line",
+     "role": "counsel",
+     "text": "Or deceive a girl confiding,"
+    },
+    {
+     "id": "l08-8",
+     "type": "line",
+     "role": "counsel",
+     "text": "Vows, etcetera, deriding."
+    },
+    {
+     "id": "l08-9",
+     "type": "line",
+     "role": "chorus",
+     "text": "He deceived a girl confiding,"
+    },
+    {
+     "id": "l08-10",
+     "type": "line",
+     "role": "chorus",
+     "text": "Vows, etcetera, deriding."
+    },
+    {
+     "id": "l08-11",
+     "type": "line",
+     "role": "counsel",
+     "text": "See my interesting client,"
+    },
+    {
+     "id": "l08-12",
+     "type": "line",
+     "role": "counsel",
+     "text": "Victim of a heartless wile!"
+    },
+    {
+     "id": "l08-13",
+     "type": "line",
+     "role": "counsel",
+     "text": "See the traitor, all defiant,"
+    },
+    {
+     "id": "l08-14",
+     "type": "line",
+     "role": "counsel",
+     "text": "Wear a supercilious smile!"
+    },
+    {
+     "id": "l08-15",
+     "type": "line",
+     "role": "counsel",
+     "text": "Sweetly smil'd my client on him,"
+    },
+    {
+     "id": "l08-16",
+     "type": "line",
+     "role": "counsel",
+     "text": "Coyly woo'd and gently won him."
+    },
+    {
+     "id": "l08-17",
+     "type": "line",
+     "role": "chorus",
+     "text": "Sweetly smil'd his client on him,"
+    },
+    {
+     "id": "l08-18",
+     "type": "line",
+     "role": "chorus",
+     "text": "Coyly woo'd and gently won him."
+    },
+    {
+     "id": "l08-19",
+     "type": "line",
+     "role": "counsel",
+     "text": "Swiftly fled each honeyed hour"
+    },
+    {
+     "id": "l08-20",
+     "type": "line",
+     "role": "counsel",
+     "text": "Spent with this unmanly male!"
+    },
+    {
+     "id": "l08-21",
+     "type": "line",
+     "role": "counsel",
+     "text": "Camberwell became a bow'r,"
+    },
+    {
+     "id": "l08-22",
+     "type": "line",
+     "role": "counsel",
+     "text": "Peckham an Arcadian vale,"
+    },
+    {
+     "id": "l08-23",
+     "type": "line",
+     "role": "counsel",
+     "text": "Breathing concentrated otto!"
+    },
+    {
+     "id": "l08-24",
+     "type": "line",
+     "role": "counsel",
+     "text": "An existence a la Watteau."
+    },
+    {
+     "id": "l08-25",
+     "type": "line",
+     "role": "chorus",
+     "text": "Bless us, concentrated otto!"
+    },
+    {
+     "id": "l08-26",
+     "type": "line",
+     "role": "chorus",
+     "text": "An existence a la Watteau."
+    },
+    {
+     "id": "l08-27",
+     "type": "line",
+     "role": "counsel",
+     "text": "Picture, then, my client naming,"
+    },
+    {
+     "id": "l08-28",
+     "type": "line",
+     "role": "counsel",
+     "text": "And insisting on the day:"
+    },
+    {
+     "id": "l08-29",
+     "type": "line",
+     "role": "counsel",
+     "text": "Picture him excuses framing,"
+    },
+    {
+     "id": "l08-30",
+     "type": "line",
+     "role": "counsel",
+     "text": "Going from her far away;"
+    },
+    {
+     "id": "l08-31",
+     "type": "line",
+     "role": "counsel",
+     "text": "Doubly criminal to do so,"
+    },
+    {
+     "id": "l08-32",
+     "type": "line",
+     "role": "counsel",
+     "text": "For the maid had bought her trousseau!"
+    },
+    {
+     "id": "l08-33",
+     "type": "line",
+     "role": "chorus",
+     "text": "Doubly criminal to do so,"
+    },
+    {
+     "id": "l08-34",
+     "type": "line",
+     "role": "chorus",
+     "text": "For the maid had bought her trousseau!"
+    },
+    {
+     "id": "l08-35",
+     "type": "line",
+     "role": "counsel",
+     "text": "Cheer up, my pretty, oh, cheer up!"
+    },
+    {
+     "id": "l08-36",
+     "type": "line",
+     "role": "chorus",
+     "text": "Cheer up, cheer up, we love you!"
+    },
+    {
+     "id": "l08-37",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Ah me! ah me!"
+    },
+    {
+     "id": "l08-38",
+     "type": "line",
+     "role": "chorus",
+     "text": "Cheer up, cheer up, we love you!"
+    },
+    {
+     "id": "l08-39",
+     "type": "line",
+     "role": "chorus",
+     "text": "Cheer up!"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "That she is reeling",
+   "items": [
+    {
+     "id": "c09",
+     "type": "song",
+     "songId": "09"
+    },
+    {
+     "id": "l09-1",
+     "type": "line",
+     "role": "judge",
+     "text": "That she is reeling"
+    },
+    {
+     "id": "l09-2",
+     "type": "line",
+     "role": "judge",
+     "text": "Is plain to me!"
+    },
+    {
+     "id": "l09-3",
+     "type": "line",
+     "role": "foreman",
+     "text": "If faint you're feeling"
+    },
+    {
+     "id": "l09-4",
+     "type": "line",
+     "role": "foreman",
+     "text": "Recline on me!"
+    },
+    {
+     "id": "l09-5",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "I shall recover"
+    },
+    {
+     "id": "l09-6",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "If left alone."
+    },
+    {
+     "id": "l09-7",
+     "type": "line",
+     "role": "chorus",
+     "text": "Oh, perjured lover,"
+    },
+    {
+     "id": "l09-8",
+     "type": "line",
+     "role": "chorus",
+     "text": "Atone, atone!"
+    },
+    {
+     "id": "l09-9",
+     "type": "line",
+     "role": "foreman",
+     "text": "Just like a father"
+    },
+    {
+     "id": "l09-10",
+     "type": "line",
+     "role": "foreman",
+     "text": "I wish to be."
+    },
+    {
+     "id": "l09-11",
+     "type": "line",
+     "role": "judge",
+     "text": "Or, if you'd rather"
+    },
+    {
+     "id": "l09-12",
+     "type": "line",
+     "role": "judge",
+     "text": "Recline on me!"
+    },
+    {
+     "id": "l09-13",
+     "type": "line",
+     "role": "counsel",
+     "text": "Oh! fetch some water"
+    },
+    {
+     "id": "l09-14",
+     "type": "line",
+     "role": "counsel",
+     "text": "From far Cologne!"
+    },
+    {
+     "id": "l09-15",
+     "type": "line",
+     "role": "chorus",
+     "text": "For this sad slaughter"
+    },
+    {
+     "id": "l09-16",
+     "type": "line",
+     "role": "chorus",
+     "text": "Atone, atone!"
+    },
+    {
+     "id": "l09-17",
+     "type": "line",
+     "role": "chorus",
+     "text": "Monster! dread our fury,"
+    },
+    {
+     "id": "l09-18",
+     "type": "line",
+     "role": "chorus",
+     "text": "There's the Judge,"
+    },
+    {
+     "id": "l09-19",
+     "type": "line",
+     "role": "chorus",
+     "text": "And we're the Jury!"
+    },
+    {
+     "id": "l09-20",
+     "type": "line",
+     "role": "chorus",
+     "text": "Monster, monster,"
+    },
+    {
+     "id": "l09-21",
+     "type": "line",
+     "role": "chorus",
+     "text": "Dread our fury!"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "title": "Oh, gentlemen, listen, I pray",
+   "items": [
+    {
+     "id": "c10",
+     "type": "song",
+     "songId": "10"
+    },
+    {
+     "id": "l10-1",
+     "type": "line",
+     "role": "defendant",
+     "text": "Oh, gentlemen, listen, I pray;"
+    },
+    {
+     "id": "l10-2",
+     "type": "line",
+     "role": "defendant",
+     "text": "Though I own that my heart has been ranging,"
+    },
+    {
+     "id": "l10-3",
+     "type": "line",
+     "role": "defendant",
+     "text": "Of nature the laws I obey,"
+    },
+    {
+     "id": "l10-4",
+     "type": "line",
+     "role": "defendant",
+     "text": "For nature is constantly changing."
+    },
+    {
+     "id": "l10-5",
+     "type": "line",
+     "role": "defendant",
+     "text": "The moon in her phases is found,"
+    },
+    {
+     "id": "l10-6",
+     "type": "line",
+     "role": "defendant",
+     "text": "The time and the wind and the weather,"
+    },
+    {
+     "id": "l10-7",
+     "type": "line",
+     "role": "defendant",
+     "text": "The months in succession come round,"
+    },
+    {
+     "id": "l10-8",
+     "type": "line",
+     "role": "defendant",
+     "text": "And you don't find two Mondays together."
+    },
+    {
+     "id": "l10-9",
+     "type": "line",
+     "role": "defendant",
+     "text": "Ah! Consider the moral, I pray,"
+    },
+    {
+     "id": "l10-10",
+     "type": "line",
+     "role": "defendant",
+     "text": "Nor bring a young fellow to sorrow,"
+    },
+    {
+     "id": "l10-11",
+     "type": "line",
+     "role": "defendant",
+     "text": "Who loves this young lady today,"
+    },
+    {
+     "id": "l10-12",
+     "type": "line",
+     "role": "defendant",
+     "text": "And loves that young lady tomorrow!"
+    },
+    {
+     "id": "l10-13",
+     "type": "line",
+     "role": "chorus",
+     "text": "Consider the moral, we pray,"
+    },
+    {
+     "id": "l10-14",
+     "type": "line",
+     "role": "chorus",
+     "text": "Nor bring a young fellow to sorrow,"
+    },
+    {
+     "id": "l10-15",
+     "type": "line",
+     "role": "chorus",
+     "text": "Who loves this young lady today,"
+    },
+    {
+     "id": "l10-16",
+     "type": "line",
+     "role": "chorus",
+     "text": "And loves that young lady tomorrow!"
+    },
+    {
+     "id": "l10-17",
+     "type": "line",
+     "role": "chorus",
+     "text": "You cannot eat breakfast all day."
+    },
+    {
+     "id": "l10-18",
+     "type": "line",
+     "role": "chorus",
+     "text": "Nor is it the act of a sinner,"
+    },
+    {
+     "id": "l10-19",
+     "type": "line",
+     "role": "chorus",
+     "text": "When breakfast is taken away,"
+    },
+    {
+     "id": "l10-20",
+     "type": "line",
+     "role": "chorus",
+     "text": "To turn your attention to dinner;"
+    },
+    {
+     "id": "l10-21",
+     "type": "line",
+     "role": "chorus",
+     "text": "And it's not in the range of belief"
+    },
+    {
+     "id": "l10-22",
+     "type": "line",
+     "role": "chorus",
+     "text": "To look upon him as a glutton,"
+    },
+    {
+     "id": "l10-23",
+     "type": "line",
+     "role": "chorus",
+     "text": "Who, when he is tired of beef,"
+    },
+    {
+     "id": "l10-24",
+     "type": "line",
+     "role": "chorus",
+     "text": "Determines to tackle the mutton."
+    },
+    {
+     "id": "l10-25",
+     "type": "line",
+     "role": "chorus",
+     "text": "Ah! But this I am willing to say,"
+    },
+    {
+     "id": "l10-26",
+     "type": "line",
+     "role": "chorus",
+     "text": "If it will appease her sorrow,"
+    },
+    {
+     "id": "l10-27",
+     "type": "line",
+     "role": "chorus",
+     "text": "I'll marry this lady today,"
+    },
+    {
+     "id": "l10-28",
+     "type": "line",
+     "role": "chorus",
+     "text": "And I'll marry the other tomorrow!"
+    },
+    {
+     "id": "l10-29",
+     "type": "line",
+     "role": "chorus",
+     "text": "But this he is willing to say,"
+    },
+    {
+     "id": "l10-30",
+     "type": "line",
+     "role": "chorus",
+     "text": "If it will appease her sorrow,"
+    },
+    {
+     "id": "l10-31",
+     "type": "line",
+     "role": "chorus",
+     "text": "He'll marry this lady today,"
+    },
+    {
+     "id": "l10-32",
+     "type": "line",
+     "role": "chorus",
+     "text": "And He'll marry the other tomorrow!"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "title": "That seems a reasonable proposition",
+   "items": [
+    {
+     "id": "c11",
+     "type": "song",
+     "songId": "11"
+    },
+    {
+     "id": "l11-1",
+     "type": "line",
+     "role": "judge",
+     "text": "That seems a reasonable proposition,"
+    },
+    {
+     "id": "l11-2",
+     "type": "line",
+     "role": "judge",
+     "text": "To which, I think, your client may agree."
+    },
+    {
+     "id": "l11-3",
+     "type": "line",
+     "role": "counsel",
+     "text": "But, I submit, m'lud, with all submission,"
+    },
+    {
+     "id": "l11-4",
+     "type": "line",
+     "role": "counsel",
+     "text": "To marry two at once is Burglaree!"
+    },
+    {
+     "id": "l11-5",
+     "type": "line",
+     "role": "counsel",
+     "text": "In the reign of James the Second,"
+    },
+    {
+     "id": "l11-6",
+     "type": "line",
+     "role": "counsel",
+     "text": "It was generally reckoned"
+    },
+    {
+     "id": "l11-7",
+     "type": "line",
+     "role": "counsel",
+     "text": "As a rather serious crime"
+    },
+    {
+     "id": "l11-8",
+     "type": "line",
+     "role": "counsel",
+     "text": "To marry two wives at one time."
+    },
+    {
+     "id": "l11-9",
+     "type": "line",
+     "role": "chorus",
+     "text": "Oh, man of learning!"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "title": "A nice dilemma we have here",
+   "items": [
+    {
+     "id": "c12",
+     "type": "song",
+     "songId": "12"
+    },
+    {
+     "id": "l12-1",
+     "type": "line",
+     "role": "judge",
+     "text": "A nice dilemma we have here,"
+    },
+    {
+     "id": "l12-2",
+     "type": "line",
+     "role": "judge",
+     "text": "That calls for all our wit,"
+    },
+    {
+     "id": "l12-3",
+     "type": "line",
+     "role": "judge",
+     "text": "For all our wit:"
+    },
+    {
+     "id": "l12-4",
+     "type": "line",
+     "role": "counsel",
+     "text": "And at this stage, it don't appear"
+    },
+    {
+     "id": "l12-5",
+     "type": "line",
+     "role": "counsel",
+     "text": "That we can settle it."
+    },
+    {
+     "id": "l12-6",
+     "type": "line",
+     "role": "defendant",
+     "text": "If I to wed the girl am loth,"
+    },
+    {
+     "id": "l12-7",
+     "type": "line",
+     "role": "defendant",
+     "text": "A breach 'twill surely be."
+    },
+    {
+     "id": "l12-8",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "And if he goes and marries both,"
+    },
+    {
+     "id": "l12-9",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "It counts as Burglaree!"
+    },
+    {
+     "id": "l12-10",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "A nice dilemma"
+    },
+    {
+     "id": "l12-11",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "We have here,"
+    },
+    {
+     "id": "l12-12",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "A nice dilemma"
+    },
+    {
+     "id": "l12-13",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "We have here,"
+    },
+    {
+     "id": "l12-14",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "A nice dilemma"
+    },
+    {
+     "id": "l12-15",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "We have here."
+    },
+    {
+     "id": "l12-16",
+     "type": "line",
+     "role": "defendant",
+     "text": "If I to wed the girl am loth,"
+    },
+    {
+     "id": "l12-17",
+     "type": "line",
+     "role": "defendant",
+     "text": "A nice dilemma we have here,"
+    },
+    {
+     "id": "l12-18",
+     "type": "line",
+     "role": "defendant",
+     "text": "That calls for all our wit,"
+    },
+    {
+     "id": "l12-19",
+     "type": "line",
+     "role": "defendant",
+     "text": "For all our wit,"
+    },
+    {
+     "id": "l12-20",
+     "type": "line",
+     "role": "defendant",
+     "text": "That calls for all,"
+    },
+    {
+     "id": "l12-21",
+     "type": "line",
+     "role": "defendant",
+     "text": "That calls for all our wit."
+    },
+    {
+     "id": "l12-22",
+     "type": "line",
+     "role": "defendant",
+     "text": "If I to wed the girl am loth,"
+    },
+    {
+     "id": "l12-23",
+     "type": "line",
+     "role": "defendant",
+     "text": "A nice dilemma we have here,"
+    },
+    {
+     "id": "l12-24",
+     "type": "line",
+     "role": "defendant",
+     "text": "That calls for all our wit,"
+    },
+    {
+     "id": "l12-25",
+     "type": "line",
+     "role": "defendant",
+     "text": "For all our wit,"
+    },
+    {
+     "id": "l12-26",
+     "type": "line",
+     "role": "defendant",
+     "text": "That calls for all,"
+    },
+    {
+     "id": "l12-27",
+     "type": "line",
+     "role": "defendant",
+     "text": "That calls for all our wit,"
+    },
+    {
+     "id": "l12-28",
+     "type": "line",
+     "role": "chorus",
+     "text": "For all our wit,"
+    },
+    {
+     "id": "l12-29",
+     "type": "line",
+     "role": "chorus",
+     "text": "That calls for all our wit."
+    },
+    {
+     "id": "l12-30",
+     "type": "line",
+     "role": "usher",
+     "text": "Silence in Court!"
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "title": "I love him, I love him",
+   "items": [
+    {
+     "id": "c13",
+     "type": "song",
+     "songId": "13"
+    },
+    {
+     "id": "l13-1",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "I love him, I love him:"
+    },
+    {
+     "id": "l13-2",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "With fervour unceasing,"
+    },
+    {
+     "id": "l13-3",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "I worship and madly adore;"
+    },
+    {
+     "id": "l13-4",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "My blind adoration"
+    },
+    {
+     "id": "l13-5",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Is ever increasing,"
+    },
+    {
+     "id": "l13-6",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "My loss I shall ever deplore."
+    },
+    {
+     "id": "l13-7",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Oh, see what a blessing,"
+    },
+    {
+     "id": "l13-8",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "What love and caressing"
+    },
+    {
+     "id": "l13-9",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "I've lost, and remember it, pray,"
+    },
+    {
+     "id": "l13-10",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "When you I'm addressing,"
+    },
+    {
+     "id": "l13-11",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Are busy assessing"
+    },
+    {
+     "id": "l13-12",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "The damages Edwin must pay,"
+    },
+    {
+     "id": "l13-13",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Must pay!"
+    },
+    {
+     "id": "l13-14",
+     "type": "line",
+     "role": "defendant",
+     "text": "I smoke like a furnace,"
+    },
+    {
+     "id": "l13-15",
+     "type": "line",
+     "role": "defendant",
+     "text": "I'm always in liquor,"
+    },
+    {
+     "id": "l13-16",
+     "type": "line",
+     "role": "defendant",
+     "text": "A ruffian, a bully, a sot;"
+    },
+    {
+     "id": "l13-17",
+     "type": "line",
+     "role": "defendant",
+     "text": "I'm sure I should thrash her,"
+    },
+    {
+     "id": "l13-18",
+     "type": "line",
+     "role": "defendant",
+     "text": "Perhaps I should kick her,"
+    },
+    {
+     "id": "l13-19",
+     "type": "line",
+     "role": "defendant",
+     "text": "I am such a very bad lot!"
+    },
+    {
+     "id": "l13-20",
+     "type": "line",
+     "role": "defendant",
+     "text": "I'm not prepossessing,"
+    },
+    {
+     "id": "l13-21",
+     "type": "line",
+     "role": "defendant",
+     "text": "As you may be guessing,"
+    },
+    {
+     "id": "l13-22",
+     "type": "line",
+     "role": "defendant",
+     "text": "She couldn't endure me a day!"
+    },
+    {
+     "id": "l13-23",
+     "type": "line",
+     "role": "defendant",
+     "text": "Recall my professing,"
+    },
+    {
+     "id": "l13-24",
+     "type": "line",
+     "role": "defendant",
+     "text": "When you are assessing"
+    },
+    {
+     "id": "l13-25",
+     "type": "line",
+     "role": "defendant",
+     "text": "The damages Edwin must pay!"
+    },
+    {
+     "id": "l13-26",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Yes he must pay."
+    },
+    {
+     "id": "l13-27",
+     "type": "line",
+     "role": "defendant",
+     "text": "I'm sure I would thrash her,"
+    },
+    {
+     "id": "l13-28",
+     "type": "line",
+     "role": "defendant",
+     "text": "Perhaps I should kick her."
+    },
+    {
+     "id": "l13-29",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "I love him, I love him,"
+    },
+    {
+     "id": "l13-30",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "With fervour unceasing,"
+    },
+    {
+     "id": "l13-31",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "I love him,"
+    },
+    {
+     "id": "l13-32",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "I worship and madly adore;"
+    },
+    {
+     "id": "l13-33",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "I love him,"
+    },
+    {
+     "id": "l13-34",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "I worship and madly adore!"
+    },
+    {
+     "id": "l13-35",
+     "type": "line",
+     "role": "judge",
+     "text": "The question, gentlemen, is one of liquor;"
+    },
+    {
+     "id": "l13-36",
+     "type": "line",
+     "role": "judge",
+     "text": "You ask for guidance, this is my reply:"
+    },
+    {
+     "id": "l13-37",
+     "type": "line",
+     "role": "judge",
+     "text": "He says, when tipsy, he would thrash and kick her,"
+    },
+    {
+     "id": "l13-38",
+     "type": "line",
+     "role": "judge",
+     "text": "Let's make him tipsy gentlemen, and try!"
+    },
+    {
+     "id": "l13-39",
+     "type": "line",
+     "role": "counsel",
+     "text": "With all respect,"
+    },
+    {
+     "id": "l13-40",
+     "type": "line",
+     "role": "counsel",
+     "text": "I do object!"
+    },
+    {
+     "id": "l13-41",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "I do object!"
+    },
+    {
+     "id": "l13-42",
+     "type": "line",
+     "role": "defendant",
+     "text": "I don't object!"
+    },
+    {
+     "id": "l13-43",
+     "type": "line",
+     "role": "counsel",
+     "text": "With all respect,"
+    },
+    {
+     "id": "l13-44",
+     "type": "line",
+     "role": "counsel",
+     "text": "I do object!"
+    },
+    {
+     "id": "l13-45",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "I do object!"
+    },
+    {
+     "id": "l13-46",
+     "type": "line",
+     "role": "defendant",
+     "text": "I don't object!"
+    },
+    {
+     "id": "l13-47",
+     "type": "line",
+     "role": "chorus",
+     "text": "With all respect"
+    },
+    {
+     "id": "l13-48",
+     "type": "line",
+     "role": "chorus",
+     "text": "We do object,"
+    },
+    {
+     "id": "l13-49",
+     "type": "line",
+     "role": "chorus",
+     "text": "We do object!"
+    },
+    {
+     "id": "l13-50",
+     "type": "line",
+     "role": "judge",
+     "text": "All the legal furies seize you!"
+    },
+    {
+     "id": "l13-51",
+     "type": "line",
+     "role": "judge",
+     "text": "No proposal seems to please you,"
+    },
+    {
+     "id": "l13-52",
+     "type": "line",
+     "role": "judge",
+     "text": "I can't sit up here all day,"
+    },
+    {
+     "id": "l13-53",
+     "type": "line",
+     "role": "judge",
+     "text": "I must shortly get away."
+    },
+    {
+     "id": "l13-54",
+     "type": "line",
+     "role": "judge",
+     "text": "Barristers, and you attorneys,"
+    },
+    {
+     "id": "l13-55",
+     "type": "line",
+     "role": "judge",
+     "text": "Set out on your homeward journeys;"
+    },
+    {
+     "id": "l13-56",
+     "type": "line",
+     "role": "judge",
+     "text": "Gentle simple minded usher,"
+    },
+    {
+     "id": "l13-57",
+     "type": "line",
+     "role": "judge",
+     "text": "Get you, if you like, to Russher;"
+    },
+    {
+     "id": "l13-58",
+     "type": "line",
+     "role": "judge",
+     "text": "Put your briefs upon the shelf,"
+    },
+    {
+     "id": "l13-59",
+     "type": "line",
+     "role": "judge",
+     "text": "I will marry her myself!"
+    },
+    {
+     "id": "l13-60",
+     "type": "line",
+     "role": "chorus",
+     "text": "Ah!"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "title": "Oh, joy unbounded",
+   "items": [
+    {
+     "id": "c14",
+     "type": "song",
+     "songId": "14"
+    },
+    {
+     "id": "l14-1",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Oh, joy unbounded,"
+    },
+    {
+     "id": "l14-2",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "With wealth surrounded,"
+    },
+    {
+     "id": "l14-3",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "The knell is sounded"
+    },
+    {
+     "id": "l14-4",
+     "type": "line",
+     "role": "plaintiff",
+     "text": "Of grief and woe."
+    },
+    {
+     "id": "l14-5",
+     "type": "line",
+     "role": "counsel",
+     "text": "With love devoted"
+    },
+    {
+     "id": "l14-6",
+     "type": "line",
+     "role": "counsel",
+     "text": "On you he's doated,"
+    },
+    {
+     "id": "l14-7",
+     "type": "line",
+     "role": "counsel",
+     "text": "To castle moated"
+    },
+    {
+     "id": "l14-8",
+     "type": "line",
+     "role": "counsel",
+     "text": "Away they go."
+    },
+    {
+     "id": "l14-9",
+     "type": "line",
+     "role": "defendant",
+     "text": "I wonder whether"
+    },
+    {
+     "id": "l14-10",
+     "type": "line",
+     "role": "defendant",
+     "text": "They'll live together"
+    },
+    {
+     "id": "l14-11",
+     "type": "line",
+     "role": "defendant",
+     "text": "In marriage tether"
+    },
+    {
+     "id": "l14-12",
+     "type": "line",
+     "role": "defendant",
+     "text": "In manner true?"
+    },
+    {
+     "id": "l14-13",
+     "type": "line",
+     "role": "usher",
+     "text": "It seems to me, sir,"
+    },
+    {
+     "id": "l14-14",
+     "type": "line",
+     "role": "usher",
+     "text": "Of such as she, sir,"
+    },
+    {
+     "id": "l14-15",
+     "type": "line",
+     "role": "usher",
+     "text": "A judge is he, sir,"
+    },
+    {
+     "id": "l14-16",
+     "type": "line",
+     "role": "usher",
+     "text": "And a good judge too!"
+    },
+    {
+     "id": "l14-17",
+     "type": "line",
+     "role": "chorus",
+     "text": "Oh, joy unbounded,"
+    },
+    {
+     "id": "l14-18",
+     "type": "line",
+     "role": "chorus",
+     "text": "With wealth surrounded,"
+    },
+    {
+     "id": "l14-19",
+     "type": "line",
+     "role": "chorus",
+     "text": "The knell is sounded"
+    },
+    {
+     "id": "l14-20",
+     "type": "line",
+     "role": "chorus",
+     "text": "Of grief and woe."
+    },
+    {
+     "id": "l14-21",
+     "type": "line",
+     "role": "chorus",
+     "text": "It seems to me, sir,"
+    },
+    {
+     "id": "l14-22",
+     "type": "line",
+     "role": "chorus",
+     "text": "Of such as she, sir,"
+    },
+    {
+     "id": "l14-23",
+     "type": "line",
+     "role": "chorus",
+     "text": "A judge is he, sir,"
+    },
+    {
+     "id": "l14-24",
+     "type": "line",
+     "role": "chorus",
+     "text": "And a good judge too!"
+    },
+    {
+     "id": "l14-25",
+     "type": "line",
+     "role": "chorus",
+     "text": "Oh joy unbounded,"
+    },
+    {
+     "id": "l14-26",
+     "type": "line",
+     "role": "chorus",
+     "text": "With wealth surrounded,"
+    },
+    {
+     "id": "l14-27",
+     "type": "line",
+     "role": "chorus",
+     "text": "The knell is sounded"
+    },
+    {
+     "id": "l14-28",
+     "type": "line",
+     "role": "chorus",
+     "text": "Of grief and woe."
+    },
+    {
+     "id": "l14-29",
+     "type": "line",
+     "role": "chorus",
+     "text": "It seems to me, sir,"
+    },
+    {
+     "id": "l14-30",
+     "type": "line",
+     "role": "chorus",
+     "text": "Of such as she, sir,"
+    },
+    {
+     "id": "l14-31",
+     "type": "line",
+     "role": "chorus",
+     "text": "A judge is he, sir,"
+    },
+    {
+     "id": "l14-32",
+     "type": "line",
+     "role": "chorus",
+     "text": "And a good judge too!"
+    },
+    {
+     "id": "l14-33",
+     "type": "line",
+     "role": "judge",
+     "text": "Yes, I am a Judge."
+    },
+    {
+     "id": "l14-34",
+     "type": "line",
+     "role": "chorus",
+     "text": "And a good Judge too!"
+    },
+    {
+     "id": "l14-35",
+     "type": "line",
+     "role": "judge",
+     "text": "Yes, I am a Judge."
+    },
+    {
+     "id": "l14-36",
+     "type": "line",
+     "role": "chorus",
+     "text": "And a good Judge too!"
+    },
+    {
+     "id": "l14-37",
+     "type": "line",
+     "role": "judge",
+     "text": "Though homeward as you trudge,"
+    },
+    {
+     "id": "l14-38",
+     "type": "line",
+     "role": "judge",
+     "text": "You declare my law is fudge,"
+    },
+    {
+     "id": "l14-39",
+     "type": "line",
+     "role": "judge",
+     "text": "Yet of beauty I'm a judge."
+    },
+    {
+     "id": "l14-40",
+     "type": "line",
+     "role": "chorus",
+     "text": "And a good judge too!"
+    },
+    {
+     "id": "l14-41",
+     "type": "line",
+     "role": "judge",
+     "text": "Though Defendant is a snob,"
+    },
+    {
+     "id": "l14-42",
+     "type": "line",
+     "role": "chorus",
+     "text": "And a great snob too!"
+    },
+    {
+     "id": "l14-43",
+     "type": "line",
+     "role": "judge",
+     "text": "Though Defendant is a snob,"
+    },
+    {
+     "id": "l14-44",
+     "type": "line",
+     "role": "chorus",
+     "text": "And a great snob too!"
+    },
+    {
+     "id": "l14-45",
+     "type": "line",
+     "role": "chorus",
+     "text": "Though Defendant is a snob,"
+    },
+    {
+     "id": "l14-46",
+     "type": "line",
+     "role": "chorus",
+     "text": "He'll reward him from his fob,"
+    },
+    {
+     "id": "l14-47",
+     "type": "line",
+     "role": "chorus",
+     "text": "So we've settled with the job,"
+    },
+    {
+     "id": "l14-48",
+     "type": "line",
+     "role": "chorus",
+     "text": "And a good job too!"
+    }
+   ]
+  }
+ ]
+}

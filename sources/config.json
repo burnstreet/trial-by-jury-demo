@@ -1,10 +1,253 @@
-{"roles": [
-  {"id": "judge", "name": "Learned Judge", "sings": true},
-  {"id": "plaintiff", "name": "Plaintiff", "sings": true},
-  {"id": "defendant", "name": "Defendant", "sings": true},
-  {"id": "counsel", "name": "Counsel", "sings": true},
-  {"id": "usher", "name": "Usher", "sings": true},
-  {"id": "foreman", "name": "Foreman", "sings": true},
-  {"id": "jury", "name": "Jury", "sings": true},
-  {"id": "bridesmaids", "name": "Bridesmaids", "sings": true}
-], "songs": []}
+{
+ "roles": [
+  {
+   "id": "judge",
+   "name": "Learned Judge",
+   "sings": true,
+   "speaks": true,
+   "voice": {
+    "engine": "xtts",
+    "speaker": "Torcull Diarmuid",
+    "language": "en"
+   }
+  },
+  {
+   "id": "plaintiff",
+   "name": "Plaintiff",
+   "sings": true,
+   "speaks": true,
+   "voice": {
+    "engine": "xtts",
+    "speaker": "Claribel Dervla",
+    "language": "en"
+   }
+  },
+  {
+   "id": "defendant",
+   "name": "Defendant",
+   "sings": true,
+   "speaks": true,
+   "voice": {
+    "engine": "xtts",
+    "speaker": "Andrew Chipper",
+    "language": "en"
+   }
+  },
+  {
+   "id": "counsel",
+   "name": "Counsel",
+   "sings": true,
+   "speaks": true,
+   "voice": {
+    "engine": "xtts",
+    "speaker": "Craig Gutsy",
+    "language": "en"
+   }
+  },
+  {
+   "id": "usher",
+   "name": "Usher",
+   "sings": true,
+   "speaks": true,
+   "voice": {
+    "engine": "xtts",
+    "speaker": "Baldur Sanjin",
+    "language": "en"
+   }
+  },
+  {
+   "id": "foreman",
+   "name": "Foreman",
+   "sings": true,
+   "speaks": true,
+   "voice": {
+    "engine": "xtts",
+    "speaker": "Viktor Eka",
+    "language": "en"
+   }
+  },
+  {
+   "id": "soprano",
+   "name": "Soprano",
+   "sings": true
+  },
+  {
+   "id": "alto",
+   "name": "Alto",
+   "sings": true
+  },
+  {
+   "id": "tenor",
+   "name": "Tenor",
+   "sings": true
+  },
+  {
+   "id": "bass",
+   "name": "Bass",
+   "sings": true
+  },
+  {
+   "id": "chorus",
+   "name": "Chorus",
+   "sings": false,
+   "speaks": true,
+   "voice": {
+    "engine": "xtts",
+    "speaker": "Ana Florence",
+    "language": "en"
+   }
+  }
+ ],
+ "songs": [
+  {
+   "id": "01",
+   "title": "Hark, the hour of ten is sounding",
+   "backing": "demucs",
+   "bpm": 117.8,
+   "beats": 2.0,
+   "key": "E",
+   "playbackOffsetSec": 0.0,
+   "number": 1
+  },
+  {
+   "id": "01a",
+   "title": "Now, jurymen, hear my advice",
+   "backing": "demucs",
+   "bpm": 89.1,
+   "beats": 2.0,
+   "key": "A",
+   "playbackOffsetSec": 0.0,
+   "number": 2
+  },
+  {
+   "id": "02",
+   "title": "When first my old, old love I knew",
+   "backing": "demucs",
+   "bpm": 114.5,
+   "beats": 4.0,
+   "key": "D",
+   "playbackOffsetSec": 0.0,
+   "number": 3
+  },
+  {
+   "id": "03",
+   "title": "Silence in Court! Silence in Court!",
+   "backing": "demucs",
+   "bpm": 89.8,
+   "beats": 4.0,
+   "key": "D",
+   "playbackOffsetSec": 0.0,
+   "number": 4
+  },
+  {
+   "id": "04",
+   "title": "When I, good friends, was called to the Bar",
+   "backing": "demucs",
+   "bpm": 211.6,
+   "beats": 4.0,
+   "key": "C",
+   "playbackOffsetSec": 0.0,
+   "number": 5
+  },
+  {
+   "id": "05",
+   "title": "Swear thou the Jury!",
+   "backing": "demucs",
+   "bpm": 88.5,
+   "beats": 4.0,
+   "key": "C",
+   "playbackOffsetSec": 0.0,
+   "number": 6
+  },
+  {
+   "id": "06",
+   "title": "Where is the Plaintiff?",
+   "backing": "demucs",
+   "bpm": 79.6,
+   "beats": 2.0,
+   "key": "Bb",
+   "playbackOffsetSec": 0.0,
+   "number": 7
+  },
+  {
+   "id": "07",
+   "title": "Oh, never, never, never",
+   "backing": "demucs",
+   "bpm": 116.2,
+   "beats": 2.0,
+   "key": "Bb",
+   "playbackOffsetSec": 0.0,
+   "number": 8
+  },
+  {
+   "id": "08",
+   "title": "May it please you, my lud!",
+   "backing": "demucs",
+   "bpm": 106.2,
+   "beats": 4.0,
+   "key": "Db",
+   "playbackOffsetSec": 0.0,
+   "number": 9
+  },
+  {
+   "id": "09",
+   "title": "That she is reeling",
+   "backing": "demucs",
+   "bpm": 169.5,
+   "beats": 4.0,
+   "key": "Bb",
+   "playbackOffsetSec": 0.0,
+   "number": 10
+  },
+  {
+   "id": "10",
+   "title": "Oh, gentlemen, listen, I pray",
+   "backing": "demucs",
+   "bpm": 123.5,
+   "beats": 3.0,
+   "key": "G",
+   "playbackOffsetSec": 0.0,
+   "number": 11
+  },
+  {
+   "id": "11",
+   "title": "That seems a reasonable proposition",
+   "backing": "demucs",
+   "bpm": 112.5,
+   "beats": 3.0,
+   "key": "Eb",
+   "playbackOffsetSec": 0.0,
+   "number": 12
+  },
+  {
+   "id": "12",
+   "title": "A nice dilemma we have here",
+   "backing": "demucs",
+   "bpm": 86.0,
+   "beats": 4.0,
+   "key": "Eb",
+   "playbackOffsetSec": 0.0,
+   "number": 13
+  },
+  {
+   "id": "13",
+   "title": "I love him, I love him",
+   "backing": "demucs",
+   "bpm": 121.9,
+   "beats": 4.0,
+   "key": "G",
+   "playbackOffsetSec": 0.0,
+   "number": 14
+  },
+  {
+   "id": "14",
+   "title": "Oh, joy unbounded",
+   "backing": "demucs",
+   "bpm": 121.5,
+   "beats": 4.0,
+   "key": "D",
+   "playbackOffsetSec": 0.0,
+   "number": 15
+  }
+ ]
+}
