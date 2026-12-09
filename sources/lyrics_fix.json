@@ -1,0 +1,120 @@
+{
+ "01": [
+  {"role": "tenor", "bar": 40, "beat": 1.0, "text": "For to- day in this a- re- na, Sum- moned by a stern sub- poe- na, Ed- win, sued by An- ge- li- na, Short- ly will ap-"},
+  {"role": "bass", "bar": 40, "beat": 1.0, "text": "For to- day in this a- re- na, Sum- moned by a stern sub- poe- na, Ed- win, sued by An- ge- li- na, Short- ly will ap-"}
+ ],
+ "02": [
+  {"role": "soprano", "bar": 30, "beat": 1.0, "text": "Tink- a- tank, Tink, tink- a- tank, tink- a- tank, tink- a- tank, Tink, tink, tink, Tink- a- tank."},
+  {"role": "soprano", "bar": 60, "beat": 0.0, "text": "Tink, tink- a- tank, tink- a- tank, tink- a- tank, Tink, tink, tink, Tink- a- tank."},
+  {"role": "alto", "bar": 30, "beat": 1.0, "text": "Tink- a- tank, Tink, tink- a- tank, tink- a- tank, tink- a- tank, Tink, tink, tink, Tink- a- tank."},
+  {"role": "alto", "bar": 60, "beat": 0.0, "text": "Tink, tink- a- tank, tink- a- tank, tink- a- tank, Tink, tink, tink, Tink- a- tank."},
+  {"role": "tenor", "bar": 30, "beat": 1.0, "text": "Tink- a- tank, Tink, tink- a- tank, tink- a- tank, tink- a- tank, Tink, tink, tink, Tink- a- tank."},
+  {"role": "tenor", "bar": 60, "beat": 0.0, "text": "Tink, tink- a- tank, tink- a- tank, tink- a- tank, Tink, tink, tink, Tink- a- tank."},
+  {"role": "bass", "bar": 30, "beat": 1.0, "text": "Tink- a- tank, Tink, tink- a- tank, tink- a- tank, tink- a- tank, Tink, tink, tink, Tink- a- tank."},
+  {"role": "bass", "bar": 60, "beat": 0.0, "text": "Tink, tink- a- tank, tink- a- tank, tink- a- tank, Tink, tink, tink, Tink- a- tank."},
+  {"role": "defendant", "bar": 59, "beat": 2.5, "text": "At last, _ one mor- _ ning I _ be- came An- o- ther's love- _ sick boy."}
+ ],
+ "03": [
+  {"role": "soprano", "bar": 16, "beat": 3.0, "text": "hail! _ all hail!"},
+  {"role": "alto", "bar": 16, "beat": 3.0, "text": "hail! _ all hail!"},
+  {"role": "tenor", "bar": 23, "beat": 2.0, "text": "all hail! _ all hail!"},
+  {"role": "bass", "bar": 23, "beat": 2.0, "text": "all hail! all _ hail!"},
+  {"role": "soprano", "bar": 36, "beat": 1.5, "text": "He'll tell us how _ _ he came to be _ _ _ a _ Judge, He'll tell us how, _ _ _ _ He'll tell us how he came to be a Judge!"},
+  {"role": "alto", "bar": 36, "beat": 1.5, "text": "_ _ _ _ He'll tell us how _ _ he came to be a Judge, He'll tell us how, He'll tell us how he came _ _ _ to _ be a Judge!"},
+  {"role": "tenor", "bar": 35, "beat": 1.5, "text": "He'll tell us how _ _ he came _ _ _ to be a Judge, _ to _ be _ a Judge, He'll tell us how, He'll tell us how _ _ he came to be a Judge!"},
+  {"role": "bass", "bar": 35, "beat": 1.5, "text": "_ _ _ _ He'll tell us how _ he came _ _ _ _ _ _ to be _ a Judge, He'll tell us how, He'll tell _ _ us how _ he be- came a Judge!"},
+  {"role": "judge", "bar": 39, "beat": 1.5, "text": "I'll tell you how,"},
+  {"role": "judge", "bar": 42, "beat": 0.0, "text": "Let me speak,"},
+  {"role": "judge", "bar": 44, "beat": 0.0, "text": "Let me speak,"},
+  {"role": "soprano", "bar": 44, "beat": 2.0, "text": "Yes, let him speak! Hush! Hush! he speaks, Hush! Hush! he speaks! Hush!"},
+  {"role": "alto", "bar": 44, "beat": 2.0, "text": "Yes, let him speak! Hush! Hush! he speaks, Hush! Hush! he speaks! Hush!"},
+  {"role": "tenor", "bar": 44, "beat": 2.0, "text": "Yes, let him speak! Hush! Hush! he speaks, Hush! Hush! he speaks! Hush! He'll tell us how he came _ _ _ _ to be a Judge!"},
+  {"role": "bass", "bar": 44, "beat": 2.0, "text": "Yes, let him speak! Hush! Hush! he speaks, Hush! Hush! he speaks! Hush! He'll tell us how he came _ _ _ _ to be a Judge!"},
+  {"role": "usher", "bar": 49, "beat": 1.0, "text": "Si- lence in court! Si- lence in court!"}
+ ],
+ "04": [
+  {"role": "judge", "bar": 20, "beat": 2.0, "text": "bought"}
+ ],
+ "05": [
+  {"role": "tenor", "bar": 31, "beat": 1.5, "text": "We'll try!"},
+  {"role": "bass", "bar": 31, "beat": 1.5, "text": "We'll try!"}
+ ],
+ "06": [
+  {"role": "usher", "bar": 18, "beat": 1.833, "text": "_ na!"},
+  {"role": "defendant", "bar": 20, "beat": 1.833, "text": "_"},
+  {"role": "soprano", "bar": 105, "beat": 0.0, "text": "Wear _ the flow- ers till they _ fade; Hap- py be thy life, O maid! Hap- py be thy life, O maid! Hap- _ py, _ hap- py be thy life, _ O maid!"},
+  {"role": "alto", "bar": 105, "beat": 0.0, "text": "Wear _ the flow- ers till they _ fade; Hap- py be thy life, O maid! Hap- py be thy life, O maid! Hap- _ py, _ hap- py be thy life, _ O maid!"}
+ ],
+ "07": [
+  {"role": "tenor", "bar": 32, "beat": 1.0, "text": "_"},
+  {"role": "bass", "bar": 32, "beat": 1.0, "text": "_"},
+  {"role": "tenor", "bar": 56, "beat": 0.0, "text": "dam-"},
+  {"role": "bass", "bar": 56, "beat": 0.0, "text": "dam-"}
+ ],
+ "08": [
+  {"role": "counsel", "bar": 45, "beat": 2.0, "text": "ca- _ dian"},
+  {"role": "soprano", "bar": 50, "beat": 2.0, "text": "Breath- ing"},
+  {"role": "alto", "bar": 50, "beat": 2.0, "text": "Breath- ing"},
+  {"role": "tenor", "bar": 50, "beat": 2.0, "text": "Breath- ing"},
+  {"role": "bass", "bar": 50, "beat": 2.0, "text": "Breath- ing"},
+  {"role": "counsel", "bar": 71, "beat": 1.5, "text": "Cheer up, my pret- ty, oh, cheer up! Cheer up, cheer"},
+  {"role": "plaintiff", "bar": 76, "beat": 0.0, "text": "Ah me! ah me!"},
+  {"role": "usher", "bar": 71, "beat": 3.0, "text": "Cheer up, cheer up, cheer up! Cheer up, cheer"}
+ ],
+ "09": [
+  {"role": "judge", "bar": 5, "beat": 0.0, "text": "see!"},
+  {"role": "soprano", "bar": 17, "beat": 0.0, "text": "tone! _ a- tone!"},
+  {"role": "alto", "bar": 17, "beat": 0.0, "text": "tone! _ a- tone!"},
+  {"role": "tenor", "bar": 17, "beat": 0.0, "text": "tone! _ a- tone!"},
+  {"role": "bass", "bar": 17, "beat": 0.0, "text": "tone! _ a- tone!"},
+  {"role": "soprano", "bar": 33, "beat": 0.0, "text": "here's"},
+  {"role": "alto", "bar": 33, "beat": 0.0, "text": "here's"}
+ ],
+ "10": [
+  {"role": "defendant", "bar": 50, "beat": 2.0, "text": "tir- ed"}
+ ],
+ "12": [
+  {"role": "judge", "bar": 4, "beat": 3.5, "text": "_"},
+  {"role": "judge", "bar": 19, "beat": 2.5, "text": "A nice di- lem- ma we have here, we have here, A nice di- lem- ma we have here, That calls for all, that calls for all our wit, For all our wit, That calls, that calls for all, that calls for all our wit."},
+  {"role": "judge", "bar": 33, "beat": 0.5, "text": "A nice di- lem- ma we have here, That calls for all, that calls for all our wit, For all our wit, That calls, that calls for all, that calls for all our wit."},
+  {"role": "counsel", "bar": 19, "beat": 2.5, "text": "A nice di- lem- ma we have here, we have here, A nice di- lem- ma we have here, That calls for all, that calls for all our wit, For all our wit, That calls, that calls for all, that calls for all our wit."},
+  {"role": "counsel", "bar": 33, "beat": 0.5, "text": "A nice di- lem- ma we have here, That calls for all, that calls for all our wit, For all our wit, That calls, that calls for all, that calls for all our wit."},
+  {"role": "usher", "bar": 16, "beat": 2.25, "text": "A nice di- lem- ma, A nice di- lem- ma A nice di- lem- ma we have here, we have here, A nice di- lem- ma we have here, That calls for all, that calls for all our wit, For all our wit, That calls, that calls for all, that calls for all our wit."},
+  {"role": "usher", "bar": 33, "beat": 0.5, "text": "A nice di- lem- ma we have here, That calls for all, that calls for all our wit, For all our wit, That calls, that calls for all, that calls for all our wit."},
+  {"role": "foreman", "bar": 16, "beat": 2.25, "text": "A nice di- lem- ma, A nice di- lem- ma A nice di- lem- ma we have here, we have here, A nice di- lem- ma we have here, That calls for all, that calls for all our wit, For all our wit, That calls, that calls for all, that calls for all our wit."},
+  {"role": "foreman", "bar": 33, "beat": 0.5, "text": "A nice di- lem- ma we have here, That calls for all, that calls for all our wit, For all our wit, That calls, that calls for all, that calls for all our wit. That calls for all, for all our wit. That calls for all our wit."},
+  {"role": "defendant", "bar": 19, "beat": 2.5, "text": "A nice di- lem- ma we have here,"},
+  {"role": "plaintiff", "bar": 24, "beat": 0.167, "text": "A nice di- lem- ma we have _ here, That calls for all our wit, For all our wit, That calls, for all, for all _ _ _ our wit, _ That calls _ _ for all _ _ our wit."},
+  {"role": "plaintiff", "bar": 34, "beat": 0.167, "text": "A nice di- lem- ma we have _ here, That calls for all our wit, For all our wit, That calls, for all, for all _ _ _ our wit, _ That calls _ _ for all _ _ our wit."},
+  {"role": "soprano", "bar": 23, "beat": 1.833, "text": "A nice di- lem- ma we have here, A nice di- lem- ma we have here, A nice di- lem- ma we have here, A nice di- lem- ma we have here, That calls for all our wit, For all our wit, That calls, for all, that calls for all our wit. A nice di- lem- ma we have here,"},
+  {"role": "soprano", "bar": 33, "beat": 1.833, "text": "A nice di- lem- ma we have here, A nice di- lem- ma we have here, A nice di- lem- ma we have here, A nice di- lem- ma we have here, That calls for all our wit, For all our wit, That calls, for all, that calls for all our wit. That calls for all, for all our wit, our wit."},
+  {"role": "alto", "bar": 23, "beat": 1.833, "text": "A nice di- lem- ma we have here, A nice di- lem- ma we have here, A nice di- lem- ma we have here, A nice di- lem- ma we have here, That calls for all our wit, For all our wit, That calls, that calls for all, that calls for all our wit. A nice di- lem- ma we have here,"},
+  {"role": "alto", "bar": 33, "beat": 1.833, "text": "A nice di- lem- ma we have here, A nice di- lem- ma we have here, A nice di- lem- ma we have here, A nice di- lem- ma we have here, That calls for all our wit, For all our wit, That calls, that calls for all, that calls for all our wit. That calls for all, for all our wit, our wit."},
+  {"role": "tenor", "bar": 23, "beat": 1.833, "text": "A nice di- lem- ma we have here, A nice di- lem- ma we have here, A nice di- lem- ma we have here, A nice di- lem- ma we have here, That calls for all our wit, For all our wit, That calls, that calls for all, that calls for all our wit. A nice di- lem- ma we have here,"},
+  {"role": "tenor", "bar": 33, "beat": 1.833, "text": "A nice di- lem- ma we have here, A nice di- lem- ma we have here, A nice di- lem- ma we have here, A nice di- lem- ma we have here, That calls for all our wit, For all our wit, That calls, that calls for all, that calls for all our wit. That calls for all, for all our wit, our wit."},
+  {"role": "bass", "bar": 22, "beat": 2.5, "text": "A nice di- lem- ma we have here, A nice di- lem- ma we have here, A nice di- lem- ma we have here, That calls for all our wit, For all our wit, That calls, that calls for all, that calls for all our wit."},
+  {"role": "bass", "bar": 32, "beat": 2.5, "text": "A nice di- lem- ma we have here, A nice di- lem- ma we have here, A nice di- lem- ma we have here, That calls for all our wit, For all our wit, That calls, that calls for all, that calls for all our wit. That calls for all, for all our wit, our wit."}
+ ],
+ "13": [
+  {"role": "plaintiff", "bar": 19, "beat": 2.0, "text": "Yes, he _ must _ _ _ pay!"},
+  {"role": "defendant", "bar": 40, "beat": 3.333, "text": "should"},
+  {"role": "plaintiff", "bar": 46, "beat": 3.333, "text": "in- creas-"},
+  {"role": "defendant", "bar": 45, "beat": 0.0, "text": "smoke like a fur- nace, I'm al- ways in li- quor, A ruf- fian, a bul- ly, A ruf- fian, a bul- ly, a sot, A ruf- fian, a ruf- fian, a bul- ly, a sot!"},
+  {"role": "soprano", "bar": 43, "beat": 3.0, "text": "She loves him, she loves him, she mad- ly a- dores! She loves him, she loves him and mad- ly a- dores! She loves him, she loves him and mad- ly a- dores!"},
+  {"role": "bass", "bar": 39, "beat": 0.0, "text": "We would be fair- ly act- ing, But this is most dis- tract- ing! If, when in li- quor, he would kick her, That is an a- bate- ment, If, when in li- quor, he would kick her, That is, that is an a- bate- ment."},
+  {"role": "tenor", "bar": 40, "beat": 0.0, "text": "We would be fair- ly act- ing, But this is most dis- _ tract- ing! If, when in li- quor, he would kick her, That is an a- bate- ment, If, when in li- quor, he would kick her, That is, that is an a- bate- ment."},
+  {"role": "defendant", "bar": 69, "beat": 2.5, "text": "I don't ob- ject, I don't ob- ject, I don't ob- ject!"},
+  {"role": "plaintiff", "bar": 69, "beat": 2.5, "text": "I do ob- ject, I do ob- ject, I do ob- ject!"}
+ ],
+ "14": [
+  {"role": "soprano", "bar": 23, "beat": 3.5, "text": "A judge is he,"},
+  {"role": "alto", "bar": 23, "beat": 3.5, "text": "A judge is he,"},
+  {"role": "bass", "bar": 23, "beat": 3.5, "text": "A judge is he,"},
+  {"role": "soprano", "bar": 31, "beat": 3.5, "text": "A judge is he,"},
+  {"role": "alto", "bar": 31, "beat": 3.5, "text": "A judge is he,"},
+  {"role": "bass", "bar": 31, "beat": 3.5, "text": "A judge is he,"},
+  {"role": "defendant", "bar": 43, "beat": 0.0, "text": "No, no, no!"},
+  {"role": "defendant", "bar": 45, "beat": 0.0, "text": "No, no, no!"},
+  {"role": "judge", "bar": 46, "beat": 3.0, "text": "I'll"}
+ ]
+}

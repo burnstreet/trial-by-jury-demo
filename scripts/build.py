@@ -2,12 +2,15 @@
 
 Score, lyrics and roles come from the karaoke MIDI (sources/midi/tbjNN.kar), timing from the recording: each MIDI
 number is aligned by chroma DTW to its recording tracks (TRACKS) and its notes are moved onto the recording's time
-axis. The mix is the sum of the two Demucs stems, so mix and backing are sample-aligned.
+axis. The mix is the sum of the two Demucs stems, so mix and backing are sample-aligned. The MIDI has the text of one
+voice only; the others walk its syllables (`walk`), and sources/lyrics_fix.json sets what the vocal score prints
+where a voice sings other words.
 
 Needs ./fetch.ps1 and Demucs (work/demucs/htdemucs/<track>/{vocals,no_vocals}.wav, see README). Run in this repo's
 root with the engine venv: python scripts/build.py [NN ...]
 """
 
+import bisect
 import json
 import re
 import subprocess
@@ -104,6 +107,7 @@ class Score:
                 syl = text.strip()
                 self.lyrics[tick] = syl if text.endswith(" ") or syl[-1] in "-,.;:!?" else syl + "-"
         self.title = self.first_line()
+        self.bare = {on for on, *_ in src[1]} - self.lyrics.keys()  # lyric voice notes without a syllable
         self.tracks = [t for t in self.tracks if t is not src or t[0] not in LYRIC_COPIES]  # its notes double a voice
 
     def first_line(self):
@@ -174,6 +178,18 @@ class Score:
             out += [(*n, r) for n, r in zip(picks, roles)]
         return sorted(out)
 
+    def voice_lyrics(self, sung):
+        """{(on, role): syllable, "" for a melisma}. The lyric track holds one voice's text; every role walks that
+        syllable sequence in order, near its own time (a canon runs ahead).
+        """
+        ticks = sorted(self.lyrics)
+        out = {}
+        for role in {r for *_, r in sung}:
+            notes = [(on, off) for on, off, _, r in sung if r == role]
+            for (on, _), j in zip(notes, walk(notes, ticks, self.bare, self.tpq)):
+                out[on, role] = "" if j is None else self.lyrics[ticks[j]]
+        return out
+
     def chroma(self, n_frames):
         """Piano-roll chroma of all played notes, on the chroma frame grid in MIDI seconds."""
         c = np.zeros((12, n_frames))
@@ -186,6 +202,36 @@ class Score:
 
     def end_tick(self):
         return max(n[1] for _, notes, _ in self.tracks for n in notes)
+
+
+def walk(notes, ticks, bare, tpq, win=8, w=0.25, skip=2.0, mel=5.0, mel_src=0.3):
+    """Syllable index per note (None: melisma) by dynamic programming over (note, syllable). A note takes a syllable
+    for `w` per quarter of distance; words left out while the voice sings cost `skip` each, after a rest
+    nothing; a melisma costs `mel_src` where the lyric voice also starts a note without a syllable (`bare`), else
+    `mel`.
+    """
+    best = {(-1, True): (0.0, None)}  # (syllable, melisma) -> (cost, previous state); -1: no syllable yet
+    trail = []
+    for i, (on, off) in enumerate(notes):
+        rest = i == 0 or on - notes[i - 1][1] >= tpq
+        holds = on in bare
+        lo, hi = bisect.bisect_left(ticks, on - win * tpq), bisect.bisect_right(ticks, on + win * tpq)
+        nxt = {}
+        for (j0, m0), (c0, _) in best.items():
+            for key, c in [((j0, True), c0 + (mel_src if holds else mel))] + [
+                ((j, False), c0 + w * abs(ticks[j] - on) / tpq + (0 if rest else skip * (j - j0 - 1)))
+                for j in range(max(lo, j0 + 1), hi)
+            ]:
+                if c < nxt.get(key, (np.inf,))[0]:
+                    nxt[key] = (c, (j0, m0))
+        trail.append(nxt)
+        best = nxt
+    key = min(best, key=lambda k: best[k][0])
+    out = []
+    for states in reversed(trail):
+        out.append(None if key[1] else key[0])
+        key = states[key][1]
+    return out[::-1]
 
 
 def norm(c):
@@ -253,6 +299,20 @@ def encode(y, dst):
         sys.exit(f"ffmpeg failed for {dst}")
 
 
+def lyric_fixes(score, sung, nid):
+    """{(on, role): syllable} from sources/lyrics_fix.json: per song, runs of a role's notes from a bar (1-based,
+    the MIDI's count) and beat, with the syllables read in the vocal score ("_": no syllable).
+    """
+    out = {}
+    for f in json.loads((ROOT / "sources" / "lyrics_fix.json").read_text(encoding="utf-8")).get(nid, []):
+        ons = [on for on, _, _, r in sung if r == f["role"]]
+        i = next((k for k, on in enumerate(ons) if score.bar_beat(on) == (f["bar"] - 1, f["beat"])), None)
+        if i is None:
+            sys.exit(f"lyrics_fix.json {nid}: no {f['role']} note at bar {f['bar']} beat {f['beat']}")
+        out.update({(on, f["role"]): "" if s == "_" else s for on, s in zip(ons[i:], f["text"].split())})
+    return out
+
+
 def build(nid, vocals, backing, starts, rec, voc):
     score = Score(ROOT / "sources" / "midi" / f"tbj{nid}.kar")
     a, b = starts[TRACKS[nid][0] - 1], starts[TRACKS[nid][1]]
@@ -275,13 +335,15 @@ def build(nid, vocals, backing, starts, rec, voc):
     breaks = np.array(score.breaks)
     notes = []
     sung = score.sung()
+    lyric = score.voice_lyrics(sung) | lyric_fixes(score, sung, nid)
     for on, off, pitch, role in sung:
         pitch += 12 if role in MEN else 0
         bar, beat = score.bar_beat(on)
         notes.append({
             "start": at(on), "end": at(off), "midi": pitch, "name": librosa.midi_to_note(pitch, unicode=False),
-            "bar": bar, "beat": beat, "dur": round((off - on) / score.tpq, 3), "lyric": score.lyrics.get(on, ""),
-            "section": None, "role": role, "repeat": False, "pass": 0, "line": int((breaks < on).sum()),
+            "bar": bar, "beat": beat, "dur": round((off - on) / score.tpq, 3), "lyric": lyric[on, role],
+            "section": None, "role": role, "repeat": False,
+            "pass": 0, "line": int((breaks < on).sum()),  # by time: all voices share a phrase
         })  # fmt: skip
     lines = sorted({n["line"] for n in notes})
     for n in notes:

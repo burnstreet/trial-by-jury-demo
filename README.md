@@ -19,7 +19,7 @@ Run in this repo's root, with the engine's venv (`../musical-practice/tools/.ven
 
 1. `./fetch.ps1`: recording, score PDFs and karaoke MIDI into `sources/`.
 2. Demucs, about an hour on the CPU (after a new run delete `work/full_*.wav` and `work/*_chroma.npy`, the caches of step 3): `py -m demucs -n htdemucs --two-stems vocals -o work/demucs sources/audio/Musik/*.mp3`
-3. `py scripts/build.py [NN ...]`: per MIDI number (`01`, `01a`, `02` … `14`) score, lyrics and roles from the MIDI, timing from the recording (chroma DTW), writes `web/data/NN.json`, `NN_mix.mp3`, `NN_vocals.mp3`, `NN_no_vocals.mp3` and the songs of `sources/config.json`.
+3. `py scripts/build.py [NN ...]`: per MIDI number (`01`, `01a`, `02` … `14`) score, lyrics and roles from the MIDI (its text is one voice's; `sources/lyrics_fix.json` holds the other voices' words where they differ, read from the vocal score), timing from the recording (chroma DTW), writes `web/data/NN.json`, `NN_mix.mp3`, `NN_vocals.mp3`, `NN_no_vocals.mp3` and the songs of `sources/config.json`.
 4. `py scripts/script.py`: `web/data/script.json`, the lyrics as spoken lines per role (choir lines: `chorus`).
 5. `./mp.ps1 tool script_render`: speech per line with local XTTS-v2 (needs `./mp.ps1 setup -Tts` in the engine).
 
