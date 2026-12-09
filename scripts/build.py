@@ -215,15 +215,14 @@ def walk(notes, ticks, bare, tpq, win=8, w=0.25, skip=2.0, mel=5.0, mel_src=0.3)
     """
     best = {(-1, True): (0.0, None)}  # (syllable, melisma) -> (cost, previous state); -1: no syllable yet
     trail = []
-    for i, (on, off) in enumerate(notes):
+    for i, (on, _off) in enumerate(notes):
         rest = i == 0 or on - notes[i - 1][1] >= tpq
         holds = on in bare
         lo, hi = bisect.bisect_left(ticks, on - win * tpq), bisect.bisect_right(ticks, on + win * tpq)
         nxt = {}
         for (j0, m0), (c0, _) in best.items():
             for key, c in [((j0, True), c0 + (mel_src if holds else mel))] + [
-                ((j, False), c0 + w * abs(ticks[j] - on) / tpq + (0 if rest else skip * (j - j0 - 1)))
-                for j in range(max(lo, j0 + 1), hi)
+                ((j, False), c0 + w * abs(ticks[j] - on) / tpq + (0 if rest else skip * (j - j0 - 1))) for j in range(max(lo, j0 + 1), hi)
             ]:
                 if c < nxt.get(key, (np.inf,))[0]:
                     nxt[key] = (c, (j0, m0))
