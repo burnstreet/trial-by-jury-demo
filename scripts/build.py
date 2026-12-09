@@ -42,8 +42,9 @@ CHOIR = {
 }  # fmt: skip
 # numbers on two 78 rpm sides: the lyric line that opens the second side (from its track title)
 SPLITS = {"02": "Oh, I was like that", "06": "Comes the broken flower", "13": "The question, gentlemen"}
-# a recitative far slower than the MIDI: aligned on its own, before the line that starts at that track second
-LEAD_IN = {"03": ("All hail", 33.0)}
+# lines pinned to the track second they are sung at (heard), where the DTW drifts: an opening after a long intro,
+# a recitative far slower than the MIDI (03 also opens on a held orchestra note the vocals stem keeps)
+ANCHORS = {"02": [("When first", 7.6)], "03": [("Silence", 7.2), ("All hail", 33.0)]}
 PIANO = {"Right Hand", "Left Hand"}
 PROGRAM = {57: "foreman", 67: "judge", 69: "counsel", 70: "usher", 71: "defendant", 73: "plaintiff"}  # instrument per character
 INSTRUMENTS = {0, 24}  # piano and guitar played on a voice staff
@@ -264,17 +265,21 @@ def align(score, rec, parts):
 
     Each score part is first stretched to 90 % of its window, so the free ends can take intro, outro and the gap
     between two 78 rpm sides; local tempo ratios are limited to 1/2..2, so no note collapses to zero length.
+    A pinned part keeps its free end but starts on the window's first frame.
     """
     n = int(score.seconds(score.end_tick()) * CSR / HOP) + 1
     mc = score.chroma(n)
     fr = CSR / HOP
     steps = np.array([[1, 1], [1, 2], [2, 1]])
     t_midi, t_rec, costs = [], [], []
-    for s0, s1, a, b in parts:
+    for s0, s1, a, b, pinned in parts:
         lo, hi = int(a * fr), int(b * fr)
         idx = np.linspace(int(s0 * fr), min(n - 1, int(s1 * fr)), int(0.9 * (hi - lo))).round().astype(int)
         cost = 1 - norm(mc[:, idx]).T @ rec[:, lo:hi]
-        d, wp = librosa.sequence.dtw(C=cost, subseq=True, step_sizes_sigma=steps, weights_add=np.zeros(3), weights_mul=np.ones(3))
+        kw = {"step_sizes_sigma": steps, "weights_add": np.zeros(3), "weights_mul": np.ones(3)}
+        d, wp = librosa.sequence.dtw(C=cost, subseq=True, **kw)
+        if pinned:  # starts on an anchor: keep the end found, align again from the window's first frame
+            d, wp = librosa.sequence.dtw(C=cost[:, : wp[0, 1] + 1], **kw)
         wp = wp[::-1]
         k = np.unique(wp[:, 0])  # [2, 1] steps skip score frames: interpolate over them
         t_rec.append(np.interp(np.arange(len(idx)), k, [wp[wp[:, 0] == i, 1].mean() for i in k]) + lo)
@@ -318,17 +323,12 @@ def lyric_fixes(score, sung, nid):
 def build(nid, vocals, backing, starts, rec, voc):
     score = Score(ROOT / "sources" / "midi" / f"tbj{nid}.kar")
     a, b = starts[TRACKS[nid][0] - 1], starts[TRACKS[nid][1]]
+    # (score second, recording second, pinned) where the parts meet; a 78 rpm side starts a second before its line
+    cuts = [(score.seconds(score.line_tick(line)), a + sec, True) for line, sec in ANCHORS.get(nid, [])]
     if nid in SPLITS:
-        line, mid = SPLITS[nid], starts[TRACKS[nid][0]]
-    elif nid in LEAD_IN:
-        line, mid = LEAD_IN[nid][0], a + LEAD_IN[nid][1] - 1.0
-    else:
-        line = None
-    if line is None:
-        parts = [(0, 10**6, a, b)]
-    else:
-        cut = score.seconds(score.line_tick(line)) - 1.0
-        parts = [(0, cut, a, mid), (cut, 10**6, mid, b)]
+        cuts.append((score.seconds(score.line_tick(SPLITS[nid])) - 1.0, starts[TRACKS[nid][0]], False))
+    edges = [(0, a, False)] + sorted(cuts) + [(10**6, b, False)]
+    parts = [(s0, s1, r0, r1, pin) for (s0, r0, pin), (s1, r1, _) in zip(edges, edges[1:])]
     t_midi, t_rec, cost = align(score, rec, parts)
     i, j = int(a * SR), int(b * SR)
     v, nv = vocals[i:j], backing[i:j]
