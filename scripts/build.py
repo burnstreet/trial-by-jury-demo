@@ -42,6 +42,8 @@ CHOIR = {
 }  # fmt: skip
 # numbers on two 78 rpm sides: the lyric line that opens the second side (from its track title)
 SPLITS = {"02": "Oh, I was like that", "06": "Comes the broken flower", "13": "The question, gentlemen"}
+# a recitative far slower than the MIDI: aligned on its own, before the line that starts at that track second
+LEAD_IN = {"03": ("All hail", 33.0)}
 PIANO = {"Right Hand", "Left Hand"}
 PROGRAM = {57: "foreman", 67: "judge", 69: "counsel", 70: "usher", 71: "defendant", 73: "plaintiff"}  # instrument per character
 INSTRUMENTS = {0, 24}  # piano and guitar played on a voice staff
@@ -316,11 +318,16 @@ def lyric_fixes(score, sung, nid):
 def build(nid, vocals, backing, starts, rec, voc):
     score = Score(ROOT / "sources" / "midi" / f"tbj{nid}.kar")
     a, b = starts[TRACKS[nid][0] - 1], starts[TRACKS[nid][1]]
-    cut = score.seconds(score.line_tick(SPLITS[nid])) - 1.0 if nid in SPLITS else None
-    if cut is None:
+    if nid in SPLITS:
+        line, mid = SPLITS[nid], starts[TRACKS[nid][0]]
+    elif nid in LEAD_IN:
+        line, mid = LEAD_IN[nid][0], a + LEAD_IN[nid][1] - 1.0
+    else:
+        line = None
+    if line is None:
         parts = [(0, 10**6, a, b)]
     else:
-        mid = starts[TRACKS[nid][0]]
+        cut = score.seconds(score.line_tick(line)) - 1.0
         parts = [(0, cut, a, mid), (cut, 10**6, mid, b)]
     t_midi, t_rec, cost = align(score, rec, parts)
     i, j = int(a * SR), int(b * SR)
