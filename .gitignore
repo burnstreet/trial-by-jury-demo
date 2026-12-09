@@ -1,0 +1,6 @@
+# fetched by fetch.ps1
+/sources/audio/
+/sources/text/
+/work/
+__pycache__/
+/engine/

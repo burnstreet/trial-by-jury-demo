@@ -1,0 +1,10 @@
+{"roles": [
+  {"id": "judge", "name": "Learned Judge", "sings": true},
+  {"id": "plaintiff", "name": "Plaintiff", "sings": true},
+  {"id": "defendant", "name": "Defendant", "sings": true},
+  {"id": "counsel", "name": "Counsel", "sings": true},
+  {"id": "usher", "name": "Usher", "sings": true},
+  {"id": "foreman", "name": "Foreman", "sings": true},
+  {"id": "jury", "name": "Jury", "sings": true},
+  {"id": "bridesmaids", "name": "Bridesmaids", "sings": true}
+], "songs": []}
