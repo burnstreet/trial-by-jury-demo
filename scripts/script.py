@@ -52,9 +52,13 @@ def main():
     scenes = []
     for n, song in enumerate(cfg["songs"], 1):
         score = Score(ROOT / "sources" / "midi" / f"tbj{song['id']}.kar")
-        items = [{"id": f"c{song['id']}", "type": "song", "songId": song["id"]}]
-        items += [{"id": f"l{song['id']}-{k}", "type": "line", "role": r, "text": t} for k, (r, t) in enumerate(lines(score), 1)]
+        items = [{"type": "song", "songId": song["id"]}]
+        items += [{"type": "line", "role": r, "text": t} for r, t in lines(score)]
         scenes.append({"id": f"s{n}", "title": song["title"], "items": items})
+    # the format wants ids of 4 chars [a-z0-9], unique in the file; regenerated each run (audio is keyed by line hash)
+    ids = iter(range(1, 0x10000))
+    for s in scenes:
+        s["items"] = [{"id": f"{next(ids):04x}", **i} for i in s["items"]]
     out = ROOT / "web" / "data" / "script.json"
     out.write_text(json.dumps({"scenes": scenes}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{out}: {len(scenes)} scenes, {sum(len(s['items']) - 1 for s in scenes)} lines")
